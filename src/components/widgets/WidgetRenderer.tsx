@@ -13,6 +13,12 @@ import {
   CriminalElementsWidget,
   ConsumerRightsSimWidget,
 } from './LawWidgets'
+import {
+  VocabFlashcardsWidget,
+  TenseTimelineWidget,
+  SentenceBuilderWidget,
+  ReadingHighlighterWidget,
+} from './EnglishWidgets'
 
 export function WidgetRenderer({ widgetId }: { widgetId: WidgetId }) {
   switch (widgetId) {
@@ -36,5 +42,13 @@ export function WidgetRenderer({ widgetId }: { widgetId: WidgetId }) {
       return <CriminalElementsWidget />
     case 'consumer-rights-sim':
       return <ConsumerRightsSimWidget />
+    case 'vocab-flashcards':
+      return <VocabFlashcardsWidget />
+    case 'tense-timeline':
+      return <TenseTimelineWidget />
+    case 'sentence-builder':
+      return <SentenceBuilderWidget />
+    case 'reading-highlighter':
+      return <ReadingHighlighterWidget />
   }
 }

@@ -1,4 +1,4 @@
-export type SubjectId = 'prob-stats' | 'law'
+export type SubjectId = 'prob-stats' | 'law' | 'english'
 
 export type WidgetId =
   | 'venn-ops'
@@ -11,6 +11,10 @@ export type WidgetId =
   | 'labor-overtime-calc'
   | 'criminal-elements'
   | 'consumer-rights-sim'
+  | 'vocab-flashcards'
+  | 'tense-timeline'
+  | 'sentence-builder'
+  | 'reading-highlighter'
 
 export interface FormulaItem {
   label: string

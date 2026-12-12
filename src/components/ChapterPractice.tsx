@@ -18,7 +18,11 @@ export function ChapterPractice({
   onAnswerQuiz: (questionId: string, selectedIndex: number, isCorrect: boolean) => void
 }) {
   const [revealedEx, setRevealedEx] = useState<Record<string, boolean>>({})
-  const isProb = subjectId === 'prob-stats'
+  const badgeCls = {
+    'prob-stats': 'bg-indigo-100 text-indigo-800',
+    law: 'bg-teal-100 text-teal-800',
+    english: 'bg-violet-100 text-violet-800',
+  }[subjectId]
 
   const correctCount = quiz.reduce(
     (acc, q) => (quizAnswers[q.id] === q.correctIndex ? acc + 1 : acc),
@@ -35,9 +39,7 @@ export function ChapterPractice({
             <p className="text-xs text-slate-500">Chọn một đáp án để xem giải thích ngay</p>
           </div>
           <div
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold tabular-nums ${
-              isProb ? 'bg-indigo-100 text-indigo-800' : 'bg-teal-100 text-teal-800'
-            }`}
+            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold tabular-nums ${badgeCls}`}
           >
             <Trophy className="w-3.5 h-3.5" />
             {correctCount}/{quiz.length} câu đúng
@@ -130,7 +132,7 @@ export function ChapterPractice({
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="text-xs sm:text-sm text-slate-800 leading-relaxed">
-                      <span className="inline-block px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-mono font-bold text-xs mr-2">
+                      <span className={`inline-block px-2 py-0.5 rounded font-mono font-bold text-xs mr-2 ${badgeCls}`}>
                         Bài {ex.code}
                       </span>
                       <MathText text={ex.prompt} />

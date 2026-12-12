@@ -37,10 +37,11 @@ function ExampleCard({
   subjectId: SubjectId
 }) {
   const [open, setOpen] = useState(true)
-  const accentBtn =
-    subjectId === 'prob-stats'
-      ? 'text-indigo-700 hover:bg-indigo-50'
-      : 'text-teal-700 hover:bg-teal-50'
+  const accentBtn = {
+    'prob-stats': 'text-indigo-700 hover:bg-indigo-50',
+    law: 'text-teal-700 hover:bg-teal-50',
+    english: 'text-violet-700 hover:bg-violet-50',
+  }[subjectId]
 
   return (
     <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs transition hover:shadow-sm">
@@ -96,7 +97,26 @@ export function LessonRenderer({
   blocks: LessonBlock[]
   subjectId: SubjectId
 }) {
-  const isProb = subjectId === 'prob-stats'
+  const theme = {
+    'prob-stats': {
+      lead: 'bg-indigo-50/50 border-indigo-200/80',
+      check: 'text-indigo-600',
+      defaultAccent: 'indigo' as const,
+      widgetIcon: 'bg-indigo-100 text-indigo-700',
+    },
+    law: {
+      lead: 'bg-teal-50/50 border-teal-200/80',
+      check: 'text-teal-600',
+      defaultAccent: 'emerald' as const,
+      widgetIcon: 'bg-teal-100 text-teal-700',
+    },
+    english: {
+      lead: 'bg-violet-50/50 border-violet-200/80',
+      check: 'text-violet-600',
+      defaultAccent: 'indigo' as const,
+      widgetIcon: 'bg-violet-100 text-violet-700',
+    },
+  }[subjectId]
 
   return (
     <div className="space-y-7">
@@ -106,11 +126,7 @@ export function LessonRenderer({
             return (
               <div
                 key={i}
-                className={`rounded-2xl p-5 border ${
-                  isProb
-                    ? 'bg-indigo-50/50 border-indigo-200/80'
-                    : 'bg-teal-50/50 border-teal-200/80'
-                } space-y-4`}
+                className={`rounded-2xl p-5 border ${theme.lead} space-y-4`}
               >
                 <p className="text-[15px] text-slate-800 leading-relaxed font-medium">
                   <MathText text={block.text} />
@@ -123,9 +139,7 @@ export function LessonRenderer({
                     {block.keyTakeaways.map((kt, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
                         <CheckCircle2
-                          className={`w-4 h-4 shrink-0 mt-0.5 ${
-                            isProb ? 'text-indigo-600' : 'text-teal-600'
-                          }`}
+                          className={`w-4 h-4 shrink-0 mt-0.5 ${theme.check}`}
                         />
                         <span>
                           <MathText text={kt} />
@@ -143,7 +157,7 @@ export function LessonRenderer({
                 <h3 className="text-base font-bold text-slate-900">{block.title}</h3>
                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {block.cards.map((card, idx) => {
-                    const accent = card.accent || (isProb ? 'indigo' : 'emerald')
+                    const accent = card.accent || theme.defaultAccent
                     return (
                       <div
                         key={idx}
@@ -259,9 +273,7 @@ export function LessonRenderer({
               >
                 <div className="flex items-start gap-2.5">
                   <div
-                    className={`p-2 rounded-xl shrink-0 ${
-                      isProb ? 'bg-indigo-100 text-indigo-700' : 'bg-teal-100 text-teal-700'
-                    }`}
+                    className={`p-2 rounded-xl shrink-0 ${theme.widgetIcon}`}
                   >
                     <FlaskConical className="w-4 h-4" />
                   </div>

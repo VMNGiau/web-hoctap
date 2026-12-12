@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { probStatsSubject } from './data/probStats'
 import { lawSubject } from './data/law'
+import { englishSubject } from './data/english'
 import type { SubjectId } from './types/course'
 import { LessonRenderer } from './components/LessonRenderer'
 import { ChapterPractice } from './components/ChapterPractice'
@@ -17,6 +18,7 @@ import {
 import {
   BarChart3,
   Scale,
+  Languages,
   Search,
   CheckCircle2,
   Circle,
@@ -33,7 +35,44 @@ import {
   StickyNote,
 } from 'lucide-react'
 
-const SUBJECTS = [probStatsSubject, lawSubject]
+const SUBJECTS = [probStatsSubject, lawSubject, englishSubject]
+
+const THEME: Record<
+  SubjectId,
+  {
+    bg: string
+    bgHover: string
+    tabActive: string
+    labelText: string
+    lessonActive: string
+    badge: string
+  }
+> = {
+  'prob-stats': {
+    bg: 'bg-indigo-600',
+    bgHover: 'bg-indigo-600 hover:bg-indigo-700',
+    tabActive: 'bg-white text-indigo-700 shadow-xs',
+    labelText: 'text-indigo-600',
+    lessonActive: 'bg-indigo-50 text-indigo-900 font-bold border border-indigo-200/80',
+    badge: 'bg-indigo-100 text-indigo-800',
+  },
+  law: {
+    bg: 'bg-teal-700',
+    bgHover: 'bg-teal-700 hover:bg-teal-800',
+    tabActive: 'bg-white text-teal-800 shadow-xs',
+    labelText: 'text-teal-700',
+    lessonActive: 'bg-teal-50 text-teal-950 font-bold border border-teal-200/80',
+    badge: 'bg-teal-100 text-teal-800',
+  },
+  english: {
+    bg: 'bg-violet-600',
+    bgHover: 'bg-violet-600 hover:bg-violet-700',
+    tabActive: 'bg-white text-violet-700 shadow-xs',
+    labelText: 'text-violet-600',
+    lessonActive: 'bg-violet-50 text-violet-950 font-bold border border-violet-200/80',
+    badge: 'bg-violet-100 text-violet-800',
+  },
+}
 
 export default function App() {
   const [subjectId, setSubjectId] = useState<SubjectId>('prob-stats')
@@ -178,7 +217,7 @@ export default function App() {
       .filter((ch) => ch.lessons.length > 0)
   }, [currentSubject, search])
 
-  const isProb = subjectId === 'prob-stats'
+  const theme = THEME[subjectId]
   const isDone = completed.includes(currentEntry.lesson.id)
 
   return (
@@ -200,9 +239,7 @@ export default function App() {
 
             <div className="flex items-center gap-2">
               <div
-                className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center text-white font-bold shadow-xs ${
-                  isProb ? 'bg-indigo-600' : 'bg-teal-700'
-                }`}
+                className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center text-white font-bold shadow-xs ${theme.bg}`}
               >
                 <BookOpen className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
@@ -222,25 +259,37 @@ export default function App() {
           >
             <button
               onClick={() => handleSelectSubject('prob-stats')}
-              className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
-                isProb
-                  ? 'bg-white text-indigo-700 shadow-xs'
+              className={`inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
+                subjectId === 'prob-stats'
+                  ? THEME['prob-stats'].tabActive
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <BarChart3 className="w-3.5 h-3.5 shrink-0" />
-              <span className="truncate">Xác suất TK</span>
+              <BarChart3 className="w-3.5 h-3.5 shrink-0 hidden sm:inline" />
+              <span className="sm:hidden">XSTK</span>
+              <span className="hidden sm:inline truncate">Xác suất TK</span>
             </button>
             <button
               onClick={() => handleSelectSubject('law')}
-              className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
-                !isProb
-                  ? 'bg-white text-teal-800 shadow-xs'
+              className={`inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
+                subjectId === 'law'
+                  ? THEME.law.tabActive
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <Scale className="w-3.5 h-3.5 shrink-0" />
+              <Scale className="w-3.5 h-3.5 shrink-0 hidden sm:inline" />
               <span className="truncate">Pháp luật</span>
+            </button>
+            <button
+              onClick={() => handleSelectSubject('english')}
+              className={`inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer ${
+                subjectId === 'english'
+                  ? THEME.english.tabActive
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Languages className="w-3.5 h-3.5 shrink-0 hidden sm:inline" />
+              <span className="truncate">Tiếng Anh</span>
             </button>
           </nav>
 
@@ -286,9 +335,7 @@ export default function App() {
               </div>
               <div className="w-16 h-2 bg-slate-200 rounded-full overflow-hidden">
                 <div
-                  className={`h-full transition-all duration-300 ${
-                    isProb ? 'bg-indigo-600' : 'bg-teal-600'
-                  }`}
+                  className={`h-full transition-all duration-300 ${theme.bg}`}
                   style={{ width: `${progressPct}%` }}
                 />
               </div>
@@ -315,9 +362,7 @@ export default function App() {
           <div className="p-4 border-b border-slate-100 space-y-3">
             <div>
               <div
-                className={`text-[11px] font-bold uppercase tracking-wider ${
-                  isProb ? 'text-indigo-600' : 'text-teal-700'
-                }`}
+                className={`text-[11px] font-bold uppercase tracking-wider ${theme.labelText}`}
               >
                 {currentSubject.code} · {currentSubject.author}
               </div>
@@ -327,7 +372,7 @@ export default function App() {
               <div className="mt-2 flex items-center gap-2 lg:hidden">
                 <div className="flex-1 h-1.5 bg-slate-200 rounded-full overflow-hidden">
                   <div
-                    className={`h-full ${isProb ? 'bg-indigo-600' : 'bg-teal-600'}`}
+                    className={`h-full ${theme.bg}`}
                     style={{ width: `${progressPct}%` }}
                   />
                 </div>
@@ -368,9 +413,7 @@ export default function App() {
                         onClick={() => handleSelectLesson(ls.id)}
                         className={`w-full min-h-[40px] text-left px-3 py-2 rounded-xl text-xs transition flex items-start gap-2.5 cursor-pointer ${
                           active
-                            ? isProb
-                              ? 'bg-indigo-50 text-indigo-900 font-bold border border-indigo-200/80'
-                              : 'bg-teal-50 text-teal-950 font-bold border border-teal-200/80'
+                            ? theme.lessonActive
                             : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900 border border-transparent'
                         }`}
                       >
@@ -396,11 +439,7 @@ export default function App() {
             <div className="mb-6 sm:mb-8 space-y-3">
               <div className="flex flex-wrap items-center gap-2 text-xs">
                 <span
-                  className={`px-2.5 py-1 rounded-md font-bold ${
-                    isProb
-                      ? 'bg-indigo-100 text-indigo-800'
-                      : 'bg-teal-100 text-teal-800'
-                  }`}
+                  className={`px-2.5 py-1 rounded-md font-bold ${theme.badge}`}
                 >
                   {currentEntry.chapter.number}: {currentEntry.chapter.title}
                 </span>
@@ -481,11 +520,7 @@ export default function App() {
                 <button
                   disabled={currentIndex === flatLessons.length - 1}
                   onClick={() => handleSelectLesson(flatLessons[currentIndex + 1].lesson.id)}
-                  className={`inline-flex items-center gap-1 px-4 py-2.5 rounded-xl text-sm font-bold text-white disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition ${
-                    isProb
-                      ? 'bg-indigo-600 hover:bg-indigo-700'
-                      : 'bg-teal-700 hover:bg-teal-800'
-                  }`}
+                  className={`inline-flex items-center gap-1 px-4 py-2.5 rounded-xl text-sm font-bold text-white disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition ${theme.bgHover}`}
                 >
                   Bài tiếp theo <ChevronRight className="w-4 h-4" />
                 </button>
@@ -520,9 +555,7 @@ export default function App() {
         <button
           disabled={currentIndex === flatLessons.length - 1}
           onClick={() => handleSelectLesson(flatLessons[currentIndex + 1].lesson.id)}
-          className={`min-h-[44px] px-3.5 rounded-xl text-xs font-bold text-white disabled:opacity-40 flex items-center gap-1 cursor-pointer ${
-            isProb ? 'bg-indigo-600' : 'bg-teal-700'
-          }`}
+          className={`min-h-[44px] px-3.5 rounded-xl text-xs font-bold text-white disabled:opacity-40 flex items-center gap-1 cursor-pointer ${theme.bg}`}
         >
           Sau <ChevronRight className="w-4 h-4" />
         </button>
