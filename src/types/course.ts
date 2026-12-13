@@ -105,6 +105,74 @@ export type LessonBlock =
         detail: string
       }[]
     }
+  | {
+      type: 'english-unit'
+      data: EnglishUnitData
+    }
+  | {
+      type: 'english-review'
+      data: EnglishReviewData
+    }
+
+export interface EnglishVocabItem {
+  word: string
+  pos?: string
+  meaning: string
+  example?: string
+  emoji?: string
+}
+
+export interface EnglishGrammarSection {
+  title: string
+  summary: string
+  table?: {
+    headers: string[]
+    rows: string[][]
+  }
+  notes?: string[]
+}
+
+export interface EnglishDrillItem {
+  prompt: string
+  options: string[]
+  answer: number
+  explain: string
+}
+
+export interface EnglishUnitData {
+  unitNumber: number
+  title: string
+  pages: string
+  warmUp: string
+  vocabSections: {
+    title: string
+    items: EnglishVocabItem[]
+  }[]
+  grammarSections: EnglishGrammarSection[]
+  reading: {
+    title: string
+    paragraphs: string[]
+    questions: EnglishDrillItem[]
+  }
+  speakingAndWriting: {
+    speakingTitle: string
+    phrases: { en: string; vi: string }[]
+    writingPrompt: string
+    sample: string
+  }
+  drills: EnglishDrillItem[]
+}
+
+export interface EnglishReviewData {
+  title: string
+  pages: string
+  covers: string
+  drills: {
+    section: string
+    instruction: string
+    items: EnglishDrillItem[]
+  }[]
+}
 
 export interface Lesson {
   id: string

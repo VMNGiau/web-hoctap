@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { LessonBlock, SubjectId } from '../types/course'
 import { MathText } from './MathText'
 import { WidgetRenderer } from './widgets/WidgetRenderer'
+import { EnglishReviewView, EnglishUnitView } from './EnglishUnitView'
 import {
   Lightbulb,
   AlertTriangle,
@@ -297,6 +298,12 @@ export function LessonRenderer({
                 </div>
               </section>
             )
+
+          case 'english-unit':
+            return <EnglishUnitView key={i} data={block.data} />
+
+          case 'english-review':
+            return <EnglishReviewView key={i} data={block.data} />
 
           default:
             return null
