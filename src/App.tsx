@@ -485,15 +485,18 @@ export default function App() {
             </section>
 
             {/* Chapter Practice & Quiz */}
-            {currentEntry.isLastInChapter && (
-              <ChapterPractice
-                quiz={currentEntry.chapter.quiz}
-                exercises={currentEntry.chapter.exercises}
-                subjectId={subjectId}
-                quizAnswers={quizAnswers}
-                onAnswerQuiz={handleAnswerQuiz}
-              />
-            )}
+            {currentEntry.isLastInChapter &&
+              (currentEntry.chapter.quiz.length > 0 ||
+                (currentEntry.chapter.exercises &&
+                  currentEntry.chapter.exercises.length > 0)) && (
+                <ChapterPractice
+                  quiz={currentEntry.chapter.quiz}
+                  exercises={currentEntry.chapter.exercises}
+                  subjectId={subjectId}
+                  quizAnswers={quizAnswers}
+                  onAnswerQuiz={handleAnswerQuiz}
+                />
+              )}
 
             {/* Desktop Footer Navigation */}
             <div className="hidden lg:flex mt-10 pt-6 border-t border-slate-200 items-center justify-between gap-4">
