@@ -65,12 +65,12 @@ const THEME: Record<
     badge: 'bg-teal-100 text-teal-800',
   },
   english: {
-    bg: 'bg-violet-600',
-    bgHover: 'bg-violet-600 hover:bg-violet-700',
-    tabActive: 'bg-white text-violet-700 shadow-xs',
-    labelText: 'text-violet-600',
-    lessonActive: 'bg-violet-50 text-violet-950 font-bold border border-violet-200/80',
-    badge: 'bg-violet-100 text-violet-800',
+    bg: 'bg-blue-600',
+    bgHover: 'bg-blue-600 hover:bg-blue-700',
+    tabActive: 'bg-white text-blue-700 shadow-xs',
+    labelText: 'text-blue-600',
+    lessonActive: 'bg-blue-50 text-blue-950 font-bold border border-blue-200/80',
+    badge: 'bg-blue-100 text-blue-800',
   },
 }
 
@@ -434,7 +434,7 @@ export default function App() {
 
         {/* Lesson Reading & Interaction Canvas */}
         <main className="flex-1 min-w-0 px-4 sm:px-8 lg:px-12 py-6 sm:py-8 pb-28 lg:pb-12">
-          <div className="max-w-4xl mx-auto">
+          <div key={currentEntry.lesson.id} data-enter="" className="max-w-4xl mx-auto">
             {/* Breadcrumb & Header */}
             <div className="mb-6 sm:mb-8 space-y-3">
               <div className="flex flex-wrap items-center gap-2 text-xs">

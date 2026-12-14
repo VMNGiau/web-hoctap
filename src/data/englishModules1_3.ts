@@ -14,8 +14,8 @@ export const englishModules1to3: Chapter[] = [
       {
         id: 'eng-u1',
         title: 'Unit 1: Family and Friends',
-        duration: '20 phút',
-        subtitle: 'Jobs, Family, To Be, Possessives & Present Simple',
+        duration: '25 phút',
+        subtitle: 'Jobs, Family, To Be, Possessives, Demonstratives & Present Simple',
         blocks: [
           {
             type: 'english-unit',
@@ -24,39 +24,37 @@ export const englishModules1to3: Chapter[] = [
               title: 'Family and Friends',
               pages: 'Trang 2–11',
               warmUp:
-                'Giới thiệu bản thân, gia đình, nghề nghiệp; sử dụng thành thạo động từ To Be, tính từ sở hữu, đại từ chỉ định (this/that/these/those) và thì Hiện tại đơn.',
+                'Giới thiệu bản thân, gia đình, nghề nghiệp; sử dụng động từ To Be, tính từ sở hữu (my, your, his, her, its, our, their), đại từ chỉ định (this/that/these/those) và thì Hiện tại đơn.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Jobs & Family',
+                  title: 'Vocabulary 1: Jobs (Nghề nghiệp)',
                   items: [
                     { word: 'teacher', pos: 'n', meaning: 'giáo viên', example: 'My sister is an English teacher.', emoji: '👩‍🏫' },
                     { word: 'singer', pos: 'n', meaning: 'ca sĩ', example: 'He wants to be a famous singer.', emoji: '🎤' },
                     { word: 'doctor', pos: 'n', meaning: 'bác sĩ', example: 'My father works as a doctor.', emoji: '👨‍⚕️' },
-                    { word: 'taxi driver', pos: 'n', meaning: 'tài xế taxi', example: 'His uncle is a taxi driver in Hanoi.', emoji: '🚕' },
-                    { word: 'shop assistant', pos: 'n', meaning: 'nhân viên bán hàng', example: 'Lan is a friendly shop assistant.', emoji: '🧑‍💼' },
+                    { word: 'taxi driver', pos: 'n', meaning: 'tài xế taxi', example: 'His uncle is a taxi driver in Ho Chi Minh City.', emoji: '🚕' },
+                    { word: 'shop assistant', pos: 'n', meaning: 'nhân viên bán hàng', example: 'Uyen is a friendly shop assistant.', emoji: '🧑‍💼' },
                     { word: 'worker', pos: 'n', meaning: 'công nhân', example: 'Many workers live near the factory.', emoji: '👷' },
-                    { word: 'parents', pos: 'n', meaning: 'bố mẹ', example: 'My parents live in Da Nang.', emoji: '👪' },
-                    { word: 'cousin', pos: 'n', meaning: 'anh/chị/em họ', example: 'Minh is my cousin.', emoji: '🧒' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Common Daily Verbs',
+                  title: 'Vocabulary 2: Daily Verbs & Collocations',
                   items: [
-                    { word: 'go', pos: 'v', meaning: 'đi', example: 'I go to college at 7 a.m.', emoji: '🚶' },
-                    { word: 'have', pos: 'v', meaning: 'có / ăn', example: 'We have lunch at 11:30.', emoji: '🍽️' },
-                    { word: 'play', pos: 'v', meaning: 'chơi', example: 'They play football after school.', emoji: '⚽' },
-                    { word: 'study', pos: 'v', meaning: 'học', example: 'She studies English every evening.', emoji: '📖' },
-                    { word: 'do', pos: 'v', meaning: 'làm', example: 'I do my homework at night.', emoji: '📝' },
-                    { word: 'eat', pos: 'v', meaning: 'ăn', example: 'He eats breakfast at 6:30.', emoji: '🥐' },
-                    { word: 'work', pos: 'v', meaning: 'làm việc', example: 'My mother works in a hospital.', emoji: '💼' },
+                    { word: 'go', pos: 'v', meaning: 'đi (go to school / go home / go out)', example: 'I go to college at 7 a.m.', emoji: '🚶' },
+                    { word: 'have', pos: 'v', meaning: 'có / ăn (have breakfast / have a sister)', example: 'We have lunch at 11:30.', emoji: '🍽️' },
+                    { word: 'play', pos: 'v', meaning: 'chơi (play tennis / play the piano)', example: 'Uncle Peter plays tennis on Sunday.', emoji: '🎾' },
+                    { word: 'study', pos: 'v', meaning: 'học (study English / study business)', example: 'She studies English every evening.', emoji: '📖' },
+                    { word: 'do', pos: 'v', meaning: 'làm (do homework / do exercises)', example: 'I do my homework at night.', emoji: '📝' },
+                    { word: 'eat', pos: 'v', meaning: 'ăn (eat rice / eat out)', example: 'He eats breakfast at 6:30.', emoji: '🥐' },
+                    { word: 'work', pos: 'v', meaning: 'làm việc (work in a café / work for a company)', example: 'Peter works part-time at a café.', emoji: '💼' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. Verb "Be", Possessives & Demonstratives',
+                  title: '1. Verb "Be", Possessives & Demonstratives (Trang 3–5)',
                   summary:
-                    'Động từ To Be chia theo chủ ngữ: I am, He/She/It is, You/We/They are. Dùng tính từ sở hữu (my, your, his, her, our, their) trước danh từ; dùng this/these (gần) và that/those (xa).',
+                    'Bài đọc mẫu trong giáo trình: "My name is Trinh. I’m 20 years old. I’m from Dong Nai, but now I’m at a college in Ho Chi Minh City. I have two sisters, Thanh and Uyen. Thanh is 19. She’s a student, too. Uyen isn’t a student. She’s a shop assistant."',
                   table: {
                     headers: ['Chủ ngữ', 'To Be (+)', 'To Be (-)', 'Tính từ sở hữu'],
                     rows: [
@@ -66,18 +64,18 @@ export const englishModules1to3: Chapter[] = [
                     ],
                   },
                   notes: [
-                    'This / That + danh từ số ít + is; These / Those + danh từ số nhiều + are.',
-                    'Đại từ sở hữu (mine, yours, his, hers, ours, theirs) đứng một mình thay cho "tính từ sở hữu + danh từ".',
+                    'Demonstratives: This (đây - số ít gần), That (kia - số ít xa), These (những cái này - số nhiều gần), Those (những cái kia - số nhiều xa).',
+                    'Câu hỏi với To Be: Đảo Am / Is / Are lên đầu câu (Are you from Hue? — Yes, I am / No, I’m not).',
                   ],
                 },
                 {
-                  title: '2. Present Simple (Thì Hiện tại đơn)',
+                  title: '2. Present Simple (Thì Hiện tại đơn — Trang 9–10)',
                   summary:
                     'Diễn tả thói quen hằng ngày, sự thật hiển nhiên hoặc nghề nghiệp cố định.',
                   table: {
                     headers: ['Dạng câu', 'I / You / We / They', 'He / She / It'],
                     rows: [
-                      ['Khẳng định (+)', 'S + V (nguyên mẫu)', 'S + V-s / -es (goes, studies, watches)'],
+                      ['Khẳng định (+)', 'S + V (nguyên mẫu)', 'S + V-s / -es (goes, studies, speaks)'],
                       ['Phủ định (-)', 'S + do not (don’t) + V', 'S + does not (doesn’t) + V'],
                       ['Nghi vấn (?)', 'Do + S + V?', 'Does + S + V?'],
                     ],
@@ -88,75 +86,67 @@ export const englishModules1to3: Chapter[] = [
                   ],
                 },
               ],
+              listening: {
+                title: 'Listening: Alex & Carey talking about family (Trang 6–7)',
+                instruction: 'Tải file nghe của lớp hoặc nghe giọng đọc AI, sau đó trả lời các câu hỏi True/False và thông tin gia đình Anna.',
+                transcript: [
+                  'Alex: Look at this photo of my family, Carey.',
+                  'Carey: Who is the old man with the walking stick?',
+                  'Alex: That’s my grandpa. He is 85 years old and he walks with a stick, but he is still very cheerful.',
+                  'Carey: And who is that man playing tennis?',
+                  'Alex: That’s my uncle Peter. He loves sports and plays tennis every weekend.',
+                  'Carey: Is that your sister playing the piano?',
+                  'Alex: No, that’s my cousin Mary. She speaks three languages—English, French, and Vietnamese—and she plays the piano very well.',
+                ],
+                exercises: [
+                  {
+                    title: 'Task 1: True (Đúng) or False (Sai) — Alex’s Family',
+                    items: [
+                      { prompt: 'Alex’s grandpa is 85 years old.', options: ['True', 'False'], answer: 0, explain: 'Trong hội thoại: "He is 85 years old".' },
+                      { prompt: 'Alex’s grandpa can run fast without a stick.', options: ['True', 'False'], answer: 1, explain: 'Ông phải đi bằng gậy ("he walks with a stick").' },
+                      { prompt: 'Uncle Peter plays tennis every weekend.', options: ['True', 'False'], answer: 0, explain: 'Trong bài: "my uncle Peter... plays tennis every weekend".' },
+                      { prompt: 'Mary is Alex’s sister.', options: ['True', 'False'], answer: 1, explain: 'Mary là chị/em họ ("my cousin Mary"), không phải em gái.' },
+                      { prompt: 'Mary can speak three languages and play the piano.', options: ['True', 'False'], answer: 0, explain: 'Mary nói 3 thứ tiếng và chơi piano rất giỏi.' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: My friend Minh',
+                title: 'Reading: My friend Minh (Trang 8–9)',
                 paragraphs: [
-                  'Minh is my best friend at college. He is nineteen years old and he comes from Hai Phong. His father is a taxi driver and his mother is a shop assistant.',
-                  'Every weekday, Minh gets up at 6:00 a.m. He has breakfast with his parents and goes to school by bus. In the afternoon, he studies in the library and plays football with our classmates. He doesn’t watch TV much because he wants to improve his English.',
+                  'My friend Minh is from Ho Chi Minh City, Vietnam. He is a businessman. His wife’s name is Jane, and she is from Boston in the United States. They live in France now because Minh works for an international company in Paris.',
+                  'At home, they speak three languages: English, French, and Vietnamese. Minh and Jane have two children—a daughter, Rose, and a son, Jack. Both Rose and Jack go to an international school near their house. They are happy and friendly.',
                 ],
                 questions: [
-                  {
-                    prompt: 'What does Minh’s father do?',
-                    options: ['He is a doctor.', 'He is a taxi driver.', 'He is a teacher.', 'He is a worker.'],
-                    answer: 1,
-                    explain: 'Trong bài đọc: "His father is a taxi driver".',
-                  },
-                  {
-                    prompt: 'How does Minh go to school?',
-                    options: ['By motorbike', 'On foot', 'By bus', 'By bike'],
-                    answer: 2,
-                    explain: 'Trong bài đọc: "goes to school by bus".',
-                  },
-                  {
-                    prompt: 'Why doesn’t Minh watch TV much?',
-                    options: [
-                      'Because he doesn’t have a TV.',
-                      'Because he works at night.',
-                      'Because he wants to improve his English.',
-                      'Because he sleeps early.',
-                    ],
-                    answer: 2,
-                    explain: 'Câu cuối: "because he wants to improve his English".',
-                  },
+                  { prompt: 'Where is Minh from?', options: ['Hanoi', 'Ho Chi Minh City', 'Boston', 'Paris'], answer: 1, explain: 'Đoạn 1: "My friend Minh is from Ho Chi Minh City, Vietnam."' },
+                  { prompt: 'Where is Minh’s wife Jane from?', options: ['France', 'Vietnam', 'The United States (Boston)', 'England'], answer: 2, explain: 'Đoạn 1: "she is from Boston in the United States."' },
+                  { prompt: 'Where do Minh and Jane live now?', options: ['In Vietnam', 'In France', 'In the USA', 'In Australia'], answer: 1, explain: 'Đoạn 1: "They live in France now".' },
+                  { prompt: 'How many languages do they speak at home?', options: ['One', 'Two', 'Three', 'Four'], answer: 2, explain: 'Đoạn 2: "they speak three languages: English, French, and Vietnamese."' },
+                  { prompt: 'What are their children’s names?', options: ['Tom and Jerry', 'Rose and Jack', 'Alex and Carey', 'Thanh and Uyen'], answer: 1, explain: 'Đoạn 2: "a daughter, Rose, and a son, Jack."' },
+                  { prompt: 'True or False: Minh and Jane’s children go to an international school.', options: ['True', 'False'], answer: 0, explain: 'Đoạn 2: "Both Rose and Jack go to an international school near their house."' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Giới thiệu bản thân & người thân',
+                speakingTitle: 'Speaking & Writing: Giới thiệu bản thân (Peter & Nga — Trang 10–11)',
                 phrases: [
-                  { en: 'Hi, I’m Nam. I’m a college student.', vi: 'Chào bạn, mình là Nam. Mình là sinh viên cao đẳng.' },
-                  { en: 'What does your mother do? — She’s a doctor.', vi: 'Mẹ bạn làm nghề gì? — Bà ấy là bác sĩ.' },
-                  { en: 'This is my friend, Minh. He comes from Hai Phong.', vi: 'Đây là bạn mình, Minh. Cậu ấy đến từ Hải Phòng.' },
-                  { en: 'Do you live with your parents?', vi: 'Bạn có sống cùng bố mẹ không?' },
+                  { en: 'Where are you from? — I’m from Dong Nai.', vi: 'Bạn đến từ đâu? — Tôi đến từ Đồng Nai.' },
+                  { en: 'What do you do? — I’m a college student.', vi: 'Bạn làm nghề gì? — Tôi là sinh viên cao đẳng.' },
+                  { en: 'Do you live with your family? — Yes, I live with my parents.', vi: 'Bạn sống cùng gia đình chứ? — Vâng, tôi sống với bố mẹ.' },
+                  { en: 'What does your sister do? — She is a shop assistant.', vi: 'Chị bạn làm nghề gì? — Chị ấy là nhân viên bán hàng.' },
                 ],
-                writingPrompt: 'Viết 4–5 câu giới thiệu hồ sơ cá nhân (tên, tuổi, quê quán, nghề nghiệp gia đình, thói quen).',
+                writingPrompt: 'So sánh Peter (Sydney, Australia — sinh viên kinh doanh, làm thêm quán cà phê) và Nga (TP.HCM — nhân viên văn phòng, ở căn hộ với hai chị, học tiếng Anh buổi tối).',
                 sample:
-                  'My name is Nga. I am 19 years old and I live in Hanoi. My father is a worker and my mother is a teacher. Every day I go to college at 7 a.m. and study English in the evening.',
+                  'My name is Nga. I am 22 years old and I live in an apartment in Ho Chi Minh City with my two sisters. I am an office worker. In my free time, I often go to the cinema with my friends, and I study English in the evening.',
               },
               drills: [
-                {
-                  prompt: 'My brother ___ a doctor at Bach Mai Hospital.',
-                  options: ['am', 'is', 'are', 'be'],
-                  answer: 1,
-                  explain: 'Chủ ngữ "My brother" (số ít, ngôi thứ 3) đi với "is".',
-                },
-                {
-                  prompt: '___ books on the table over there are mine.',
-                  options: ['This', 'That', 'These', 'Those'],
-                  answer: 3,
-                  explain: '"books" là số nhiều và "over there" chỉ khoảng cách xa → dùng Those.',
-                },
-                {
-                  prompt: 'She ___ English every morning before class.',
-                  options: ['study', 'studys', 'studies', 'studying'],
-                  answer: 2,
-                  explain: 'Ngôi She + động từ tận cùng phụ âm + y → đổi y thành ies (studies).',
-                },
-                {
-                  prompt: '___ your parents live in Ho Chi Minh City?',
-                  options: ['Do', 'Does', 'Is', 'Are'],
-                  answer: 0,
-                  explain: '"your parents" là số nhiều, động từ thường "live" → trợ động từ Do.',
-                },
+                { prompt: 'Thanh and Uyen ___ my sisters. (Exercise C)', options: ['am', 'is', 'are', 'be'], answer: 2, explain: 'Chủ ngữ số nhiều (Thanh and Uyen) đi với are.' },
+                { prompt: 'Uyen ___ a student. She is a shop assistant.', options: ['am not', 'isn’t', 'aren’t', 'doesn’t'], answer: 1, explain: 'Uyen là ngôi thứ 3 số ít → phủ định dùng isn’t.' },
+                { prompt: '___ are my parents over there. (Exercise G)', options: ['This', 'That', 'These', 'Those'], answer: 3, explain: '"parents" là số nhiều, "over there" chỉ vị trí xa → Those.' },
+                { prompt: 'Look at ___ photo in my hand.', options: ['this', 'that', 'these', 'those'], answer: 0, explain: '"photo" số ít và đang cầm trên tay (gần) → this.' },
+                { prompt: '___ your brother work in a bank?', options: ['Do', 'Does', 'Is', 'Are'], answer: 1, explain: 'Câu hỏi Hiện tại đơn với động từ thường "work" và chủ ngữ "your brother" → Does.' },
+                { prompt: 'Minh ___ to college by bus every morning.', options: ['go', 'goes', 'going', 'is go'], answer: 1, explain: 'Ngôi thứ 3 số ít (Minh) + động từ tận cùng -o → goes.' },
+                { prompt: 'They ___ watch TV on weekdays because they are busy.', options: ['don’t', 'doesn’t', 'aren’t', 'isn’t'], answer: 0, explain: 'Phủ định Hiện tại đơn với chủ ngữ "They" → don’t.' },
+                { prompt: 'That is my uncle. ___ name is Peter.', options: ['My', 'Her', 'His', 'Their'], answer: 2, explain: 'Uncle (chú/bác - nam) → tính từ sở hữu là His.' },
               ],
             },
           },
@@ -165,8 +155,8 @@ export const englishModules1to3: Chapter[] = [
       {
         id: 'eng-u2',
         title: 'Unit 2: Leisure Time',
-        duration: '20 phút',
-        subtitle: 'Sports (Play/Do/Go), Adverbs of Frequency & Can / Can’t',
+        duration: '25 phút',
+        subtitle: 'Sports (play/do/go), Adverbs of Frequency & Can / Can’t',
         blocks: [
           {
             type: 'english-unit',
@@ -175,186 +165,169 @@ export const englishModules1to3: Chapter[] = [
               title: 'Leisure Time',
               pages: 'Trang 12–19',
               warmUp:
-                'Nói về sở thích, thể thao, hoạt động lúc rảnh rỗi; sử dụng đúng Play / Do / Go, trạng từ chỉ tần suất và động từ khuyết thiếu Can / Can’t.',
+                'Nói về sở thích và hoạt động lúc rảnh; phân biệt động từ đi với môn thể thao (play/do/go), trạng từ tần suất (0%–100%) và động từ khuyết thiếu Can/Can’t.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Sports & Play / Do / Go',
+                  title: 'Vocabulary 1: Action Verbs & Sports (Trang 12–13)',
                   items: [
-                    { word: 'swim', pos: 'v', meaning: 'bơi lội', example: 'Can you swim across the pool?', emoji: '🏊' },
-                    { word: 'ski', pos: 'v', meaning: 'trượt tuyết', example: 'People ski in winter.', emoji: '⛷️' },
-                    { word: 'play basketball', pos: 'v-phr', meaning: 'chơi bóng rổ (PLAY + bóng/thi đấu)', example: 'They play basketball on Sundays.', emoji: '🏀' },
-                    { word: 'do karate / yoga', pos: 'v-phr', meaning: 'tập karate / yoga (DO + võ/thể dục)', example: 'Mai does yoga every morning.', emoji: '🥋' },
-                    { word: 'go jogging', pos: 'v-phr', meaning: 'chạy bộ (GO + V-ing)', example: 'I often go jogging in the park.', emoji: '🏃' },
+                    { word: 'play (football / tennis / badminton / volleyball)', pos: 'v', meaning: 'chơi môn thể thao có bóng hoặc thi đấu đối kháng', example: 'We play badminton after class.', emoji: '🏸' },
+                    { word: 'do (karate / yoga / aerobics / track and field)', pos: 'v', meaning: 'tập võ thuật hoặc thể dục cá nhân', example: 'She does yoga every morning.', emoji: '🧘' },
+                    { word: 'go (swimming / jogging)', pos: 'v', meaning: 'đi tập môn kết thúc bằng -ing', example: 'He goes jogging in the park.', emoji: '🏃' },
+                    { word: 'swim / jump / ski / draw / ride / sing', pos: 'v', meaning: 'bơi / nhảy / trượt tuyết / vẽ / cưỡi (xe đạp) / hát', example: 'Can you ride a bicycle?', emoji: '🚴' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Free-time Activities',
+                  title: 'Vocabulary 2: Free-time Activities (Trang 17–18)',
                   items: [
-                    { word: 'listening to music', pos: 'phr', meaning: 'nghe nhạc', example: 'She loves listening to music.', emoji: '🎧' },
-                    { word: 'reading magazines', pos: 'phr', meaning: 'đọc tạp chí', example: 'He likes reading sports magazines.', emoji: '📰' },
-                    { word: 'surfing the internet', pos: 'phr', meaning: 'lướt internet', example: 'Students often surf the internet.', emoji: '🌐' },
-                    { word: 'taking photos', pos: 'phr', meaning: 'chụp ảnh', example: 'Taking photos is my favorite hobby.', emoji: '📸' },
-                    { word: 'playing video games', pos: 'phr', meaning: 'chơi điện tử', example: 'Don’t spend too much time playing video games.', emoji: '🎮' },
-                    { word: 'watching films', pos: 'phr', meaning: 'xem phim', example: 'We enjoy watching films on Saturdays.', emoji: '🎬' },
+                    { word: 'listening to music', pos: 'n-phr', meaning: 'nghe nhạc', example: 'I like listening to country music.', emoji: '🎧' },
+                    { word: 'surfing the internet', pos: 'n-phr', meaning: 'lướt mạng internet', example: 'Teenagers enjoy surfing the internet.', emoji: '🌐' },
+                    { word: 'taking photos', pos: 'n-phr', meaning: 'chụp ảnh', example: 'She loves taking photos of nature.', emoji: '📷' },
+                    { word: 'reading books / magazines', pos: 'n-phr', meaning: 'đọc sách / tạp chí', example: 'My dad likes reading magazines.', emoji: '📚' },
+                    { word: 'playing video games / basketball', pos: 'n-phr', meaning: 'chơi điện tử / bóng rổ', example: 'Alex plays video games at weekends.', emoji: '🎮' },
+                    { word: 'watching films / dancing / drawing', pos: 'n-phr', meaning: 'xem phim / nhảy múa / vẽ tranh', example: 'We enjoy watching films together.', emoji: '🎬' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. Adverbs of Frequency (Trạng từ chỉ tần suất)',
+                  title: '1. Adverbs of Frequency (Trạng từ tần suất — Trang 13–14)',
                   summary:
-                    'Thứ tự từ 0% đến 100%: never → hardly ever → sometimes → often → usually → always.',
+                    'Bài mẫu trong sách ("Peter’s Sunday"): "On Sunday, Peter usually gets up late. He does judo and plays chess in the morning. In the afternoon, he goes to the park and plays football with friends. In the evening, he always does his homework, then goes to the gym for yoga until 10 p.m."',
                   table: {
-                    headers: ['Mức độ', 'Trạng từ', 'Vị trí trong câu'],
+                    headers: ['Mức độ', 'Trạng từ', 'Nghĩa tiếng Việt', 'Ví dụ'],
                     rows: [
-                      ['0% → 100%', 'never → hardly ever → sometimes → often → usually → always', 'Đứng TRƯỚC động từ thường: He usually gets up early.'],
-                      ['Với To Be', 'am / is / are + trạng từ', 'Đứng SAU To Be: She is often late for class.'],
+                      ['100%', 'always', 'luôn luôn', 'I always brush my teeth before bed.'],
+                      ['80%', 'usually', 'thường xuyên', 'She usually goes jogging at 6 a.m.'],
+                      ['60%', 'often', 'thường', 'We often play football on Sunday.'],
+                      ['40%', 'sometimes', 'thỉnh thoảng', 'He sometimes eats out.'],
+                      ['10%', 'hardly ever', 'hầu như không', 'They hardly ever watch TV.'],
+                      ['0%', 'never', 'không bao giờ', 'I never drink coffee at night.'],
                     ],
                   },
                   notes: [
-                    'Câu hỏi tần suất dùng: How often do/does + S + V?',
-                    'Sometimes có thể đứng đầu câu để nhấn mạnh.',
+                    'Vị trí: Đứng TRƯỚC động từ thường (I always go...) và SAU động từ To Be (She is always early).',
                   ],
                 },
                 {
-                  title: '2. Can / Can’t (Khả năng & Xin phép)',
+                  title: '2. Modal Verb: Can / Can’t (Trang 18)',
                   summary:
-                    'Can (/kæn/) và Can’t (/kɑːnt/) dùng chung cho mọi chủ ngữ, không thêm -s/-es và theo sau luôn là động từ nguyên mẫu (bare infinitive).',
+                    'Diễn tả khả năng làm được việc gì (/kæn/ khi nhấn, /kɑːnt/ phủ định). Động từ theo sau luôn ở dạng nguyên mẫu không "to".',
                   table: {
                     headers: ['Dạng', 'Cấu trúc', 'Ví dụ'],
                     rows: [
-                      ['Khẳng định', 'S + can + V', 'She can draw very well.'],
-                      ['Phủ định', 'S + cannot (can’t) + V', 'I can’t ski.'],
-                      ['Nghi vấn', 'Can + S + V?', 'Can you ride a bike? — Yes, I can.'],
+                      ['Khẳng định (+)', 'S + can + V (nguyên mẫu)', 'She can speak English and Chinese.'],
+                      ['Phủ định (-)', 'S + can’t (cannot) + V', 'I can’t drive a car.'],
+                      ['Nghi vấn (?)', 'Can + S + V?', 'Can you play the guitar? — Yes, I can.'],
                     ],
                   },
                 },
               ],
+              listening: {
+                title: 'Listening: Free-time Activities & Frequency (Trang 14–15)',
+                instruction: 'Nghe đoạn hội thoại giữa Uyen, Carey và Alex về các môn thể thao và tần suất tập luyện.',
+                transcript: [
+                  'Carey: Do you do much exercise, Uyen?',
+                  'Uyen: Well, I usually go jogging in the morning and sometimes go swimming on weekends.',
+                  'Alex: How about riding bicycles? I ride my bicycle to school every day and play video games in the evening.',
+                  'Carey: I don’t play video games. I like taking walks in the park and playing golf with my dad on Sundays.',
+                ],
+                exercises: [
+                  {
+                    title: 'Listening Comprehension (MCQs)',
+                    items: [
+                      { prompt: 'What does Uyen usually do in the morning?', options: ['Plays golf', 'Goes jogging', 'Plays video games', 'Rides a horse'], answer: 1, explain: 'Uyen nói: "I usually go jogging in the morning".' },
+                      { prompt: 'Who rides a bicycle to school every day?', options: ['Carey', 'Uyen', 'Alex', 'Peter'], answer: 2, explain: 'Alex nói: "I ride my bicycle to school every day".' },
+                      { prompt: 'What does Carey like doing with her dad on Sundays?', options: ['Playing golf', 'Swimming', 'Playing football', 'Doing karate'], answer: 0, explain: 'Carey thích đi dạo công viên và chơi golf cùng bố vào Chủ nhật.' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: Mai on Saturdays & Hoa’s Country House',
+                title: 'Reading 1: Mai on Saturdays (Trang 16)',
                 paragraphs: [
-                  'On Saturdays, Mai usually gets up at 7:00. She does yoga for thirty minutes, then has breakfast with her family. In the afternoon, she often goes jogging or reads books in the garden. She never plays video games because she thinks they are boring.',
-                  'Mai’s friend, Hoa, has a second house in the country. It is quiet and surrounded by green trees. Every weekend, Hoa’s family goes there to relax, take photos, and enjoy fresh air.',
+                  'On Saturdays, Mai usually gets up at 7:30. After breakfast, she often goes shopping with her mum at the local market. In the afternoon, she listens to music in her room. Mai loves hip-hop music, while her sister prefers country music. She sometimes downloads MP3 songs from the internet.',
+                  'In the evening, Mai goes to a youth club with her best friends. They play table tennis, chat, and practice English songs together.',
                 ],
                 questions: [
-                  {
-                    prompt: 'What does Mai do after getting up on Saturdays?',
-                    options: ['She plays video games.', 'She does yoga.', 'She goes shopping.', 'She watches films.'],
-                    answer: 1,
-                    explain: 'Bài đọc nêu: "She does yoga for thirty minutes".',
-                  },
-                  {
-                    prompt: 'How often does Mai play video games?',
-                    options: ['Always', 'Usually', 'Sometimes', 'Never'],
-                    answer: 3,
-                    explain: '"She never plays video games".',
-                  },
-                  {
-                    prompt: 'What is Hoa’s second house in the country like?',
-                    options: ['Noisy and crowded', 'Quiet with green trees', 'Small and dark', 'In the city center'],
-                    answer: 1,
-                    explain: '"It is quiet and surrounded by green trees."',
-                  },
+                  { prompt: 'Who does Mai often go shopping with on Saturday mornings?', options: ['Her sister', 'Her mum', 'Her teacher', 'Her cousin'], answer: 1, explain: 'Đoạn 1: "she often goes shopping with her mum".' },
+                  { prompt: 'What kind of music does Mai love?', options: ['Country music', 'Rock music', 'Hip-hop music', 'Classical music'], answer: 2, explain: 'Đoạn 1: "Mai loves hip-hop music".' },
+                  { prompt: 'Where does Mai go on Saturday evenings?', options: ['To the cinema', 'To a youth club', 'To the supermarket', 'To the gym'], answer: 1, explain: 'Đoạn 2: "Mai goes to a youth club with her best friends."' },
+                ],
+              },
+              secondReading: {
+                title: 'Reading 2: Hoa’s Second House in the Country (Trang 16–17)',
+                paragraphs: [
+                  'Hoa lives in an apartment in Ho Chi Minh City, but her family has a second house in a quiet village about one hour from the city. Every weekend, she visits her grandmother there.',
+                  'Her grandmother has a big garden with many fruit trees and a small tennis court behind the house. Hoa loves playing tennis with her cousins and watching football on TV because she is a big football fan.',
+                ],
+                questions: [
+                  { prompt: 'True or False: Hoa’s second house is three hours from Ho Chi Minh City.', options: ['True', 'False'], answer: 1, explain: 'Ngôi nhà cách TP.HCM khoảng 1 giờ đi ("about one hour from the city").' },
+                  { prompt: 'True or False: Hoa’s grandmother has a garden and a tennis court.', options: ['True', 'False'], answer: 0, explain: 'Trong bài: "a big garden... and a small tennis court".' },
+                  { prompt: 'True or False: Hoa dislikes watching football.', options: ['True', 'False'], answer: 1, explain: 'Hoa là người hâm mộ bóng đá cuồng nhiệt ("a big football fan").' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Hỏi về sở thích & khả năng',
+                speakingTitle: 'Speaking: Asking about Abilities & Free Time',
                 phrases: [
-                  { en: 'What do you do in your free time?', vi: 'Bạn làm gì vào thời gian rảnh?' },
-                  { en: 'How often do you go swimming? — Twice a week.', vi: 'Bạn đi bơi thường xuyên không? — Hai lần một tuần.' },
-                  { en: 'Can you play the guitar? — No, I can’t, but I can sing.', vi: 'Bạn chơi đàn guitar được không? — Không, nhưng mình hát được.' },
+                  { en: 'What do you do in your free time? — I often listen to music.', vi: 'Bạn làm gì lúc rảnh? — Tôi thường nghe nhạc.' },
+                  { en: 'How often do you go swimming? — Twice a week.', vi: 'Bạn đi bơi bao lâu một lần? — Hai lần một tuần.' },
+                  { en: 'Can you play badminton? — Yes, I can, a little.', vi: 'Bạn biết chơi cầu lông không? — Có, một chút.' },
                 ],
-                writingPrompt: 'Viết 4–5 câu về hoạt động cuối tuần của bạn (dùng ít nhất 2 trạng từ tần suất).',
+                writingPrompt: 'Viết 4–5 câu về thói quen ngày Chủ nhật và khả năng của bản thân (dùng trạng từ tần suất + can/can’t).',
                 sample:
-                  'On Sundays, I always get up late at 8:00. I usually go jogging with my friend in the park, and sometimes we play badminton. In the evening, I often listen to music.',
+                  'On Sundays, I usually get up at 7:00 and go jogging in the park. In the afternoon, I often play badminton with my friends. I can swim very well, but I can’t ski. In the evening, I always prepare my lessons for Monday.',
               },
               drills: [
-                {
-                  prompt: 'My sister ___ aerobics three times a week.',
-                  options: ['plays', 'does', 'goes', 'makes'],
-                  answer: 1,
-                  explain: 'Aerobics (thể dục nhịp điệu) đi với động từ DO → does.',
-                },
-                {
-                  prompt: 'Chọn câu đúng vị trí trạng từ tần suất:',
-                  options: [
-                    'They are always happy on weekends.',
-                    'They always are happy on weekends.',
-                    'He goes never to the cinema.',
-                    'She can plays chess very well.',
-                  ],
-                  answer: 0,
-                  explain: 'Trạng từ tần suất (always) đứng sau To Be (are).',
-                },
-                {
-                  prompt: 'Can your brother ___ a horse?',
-                  options: ['rides', 'riding', 'ride', 'to ride'],
-                  answer: 2,
-                  explain: 'Sau Can/Can’t + động từ nguyên mẫu không to (ride).',
-                },
+                { prompt: 'My sister ___ yoga three times a week.', options: ['plays', 'does', 'goes', 'makes'], answer: 1, explain: 'Yoga là môn tập cá nhân không dùng bóng → do yoga.' },
+                { prompt: 'They ___ swimming at the sports center every Sunday.', options: ['go', 'play', 'do', 'take'], answer: 0, explain: 'Hoạt động có đuôi -ing (swimming) → go swimming.' },
+                { prompt: 'She ___ late for class. She is very punctual.', options: ['never is', 'is never', 'never be', 'doesn’t never'], answer: 1, explain: 'Trạng từ tần suất (never) đứng SAU động từ To Be (is).' },
+                { prompt: '___ you speak French? — No, I can’t.', options: ['Do', 'Are', 'Can', 'Does'], answer: 2, explain: 'Câu trả lời là "No, I can’t" → câu hỏi dùng Can.' },
+                { prompt: 'He can ___ the guitar very well.', options: ['plays', 'to play', 'playing', 'play'], answer: 3, explain: 'Sau modal verb "can" dùng động từ nguyên mẫu không "to".' },
+                { prompt: 'Choose the correct word: "___ the internet"', options: ['surf', 'ride', 'play', 'do'], answer: 0, explain: 'Cụm cố định: surf the internet (lướt mạng).' },
+                { prompt: 'Peter ___ his homework in the evening.', options: ['always do', 'do always', 'always does', 'does always'], answer: 2, explain: 'Trạng từ tần suất "always" đứng trước động từ thường "does".' },
               ],
             },
           },
         ],
       },
       {
-        id: 'eng-r12',
-        title: 'Review & Expansion: Units 1 & 2',
-        duration: '15 phút',
-        subtitle: 'Tổng ôn To Be, Present Simple, Word Order & Can/Can’t (Trang 20–23)',
+        id: 'eng-r1',
+        title: 'Review & Expansion: Units 1–2',
+        duration: '20 phút',
+        subtitle: 'Tổng hợp bài tập To Be, Present Simple, Word Order, Can/Can’t (Trang 20–23)',
         blocks: [
           {
             type: 'english-review',
             data: {
-              title: 'Review & Expansion — Units 1 & 2',
+              title: 'Review & Expansion 1 & 2 (Drills A–J)',
               pages: 'Trang 20–23',
-              covers: 'Kiểm tra tổng hợp am/is/are, Present Simple (+ / - / ?), trật tự trạng từ tần suất và Can / Can’t.',
+              covers: 'Ôn tập To Be (am/is/are), Present Simple (+ / - / ?), trật tự từ và Can/Can’t.',
               drills: [
                 {
-                  section: 'Drills A–E: Verb "Be" & Present Simple',
-                  instruction: 'Chọn đáp án đúng để hoàn thành câu theo đúng thì và chủ ngữ.',
+                  section: 'Part A–C: Verb "Be" & Questions',
+                  instruction: 'Chọn dạng đúng của động từ To Be.',
                   items: [
-                    {
-                      prompt: 'My parents ___ at work right now; they ___ at home.',
-                      options: ['aren’t / are', 'isn’t / is', 'don’t / do', 'am not / am'],
-                      answer: 0,
-                      explain: '"My parents" là số nhiều, không có động từ thường → dùng aren’t / are.',
-                    },
-                    {
-                      prompt: 'What time ___ the first train ___?',
-                      options: ['do / leave', 'does / leave', 'does / leaves', 'is / leave'],
-                      answer: 1,
-                      explain: '"the first train" là ngôi thứ 3 số ít → Does + S + V nguyên mẫu (leave).',
-                    },
-                    {
-                      prompt: 'Hoa ___ coffee; she prefers green tea.',
-                      options: ['don’t drink', 'doesn’t drinks', 'doesn’t drink', 'isn’t drink'],
-                      answer: 2,
-                      explain: 'Phủ định Hiện tại đơn với chủ ngữ Hoa: doesn’t + V nguyên mẫu (drink).',
-                    },
+                    { prompt: 'I ___ a college student and my brother ___ an engineer.', options: ['am / is', 'is / are', 'am / are', 'are / is'], answer: 0, explain: 'I → am; my brother (ngôi thứ 3 số ít) → is.' },
+                    { prompt: '___ your parents at home right now?', options: ['Is', 'Are', 'Do', 'Am'], answer: 1, explain: 'Your parents (số nhiều) → Are.' },
+                    { prompt: 'No, they ___. They are at work.', options: ['isn’t', 'don’t', 'aren’t', 'not'], answer: 2, explain: 'Trả lời phủ định với they → aren’t.' },
                   ],
                 },
                 {
-                  section: 'Drills F–J: Word Order, Adverbs & Can/Can’t',
-                  instruction: 'Chọn câu có trật tự từ và ngữ pháp chính xác.',
+                  section: 'Part D–H: Present Simple & Word Order',
+                  instruction: 'Hoàn thành câu khẳng định, phủ định và câu hỏi thì Hiện tại đơn.',
                   items: [
-                    {
-                      prompt: 'Sắp xếp: (often / in the library / studies / Minh / after class)',
-                      options: [
-                        'Minh studies often in the library after class.',
-                        'Minh often studies in the library after class.',
-                        'Often Minh studies after class in the library.',
-                        'Minh studies in the library after class often.',
-                      ],
-                      answer: 1,
-                      explain: 'Trạng từ tần suất (often) đứng ngay trước động từ thường (studies).',
-                    },
-                    {
-                      prompt: '“___ you speak Japanese?” — “Only a little, I ___ write kanji.”',
-                      options: ['Can / can’t', 'Do / am not', 'Can / don’t', 'Are / can’t'],
-                      answer: 0,
-                      explain: 'Hỏi và phủ định về khả năng → Can / can’t.',
-                    },
+                    { prompt: 'She ___ (study) English every Monday and Wednesday.', options: ['study', 'studys', 'studies', 'is study'], answer: 2, explain: 'Phụ âm d + y → đổi y thành ies: studies.' },
+                    { prompt: 'Order the words: usually / on / football / Sunday / plays / he', options: ['He plays usually football on Sunday.', 'He usually plays football on Sunday.', 'Usually he football plays on Sunday.', 'He plays football usually on Sunday.'], answer: 1, explain: 'Trạng từ tần suất "usually" đứng trước động từ thường "plays".' },
+                    { prompt: 'My father ___ coffee in the evening.', options: ['don’t drink', 'doesn’t drinks', 'doesn’t drink', 'isn’t drink'], answer: 2, explain: 'Phủ định Hiện tại đơn ngôi thứ 3 số ít: doesn’t + V nguyên mẫu.' },
+                    { prompt: '___ she ___ near the train station?', options: ['Does / live', 'Do / lives', 'Is / live', 'Does / lives'], answer: 0, explain: 'Câu hỏi với động từ thường "live" → Does + S + V nguyên mẫu.' },
+                  ],
+                },
+                {
+                  section: 'Part I–J: Can / Can’t',
+                  instruction: 'Sắp xếp câu và chọn đáp án đúng với Can/Can’t.',
+                  items: [
+                    { prompt: 'Order: swim / can / well / very / sister / my', options: ['My sister can swim very well.', 'Can my sister swim very well.', 'My sister swim can very well.', 'My very well can swim sister.'], answer: 0, explain: 'S + can + V + trạng ngữ chỉ cách thức.' },
+                    { prompt: 'I don’t have a driving license, so I ___ drive a car.', options: ['can', 'can’t', 'am not', 'don’t can'], answer: 1, explain: 'Không có bằng lái → không thể lái xe: can’t.' },
                   ],
                 },
               ],
@@ -363,34 +336,7 @@ export const englishModules1to3: Chapter[] = [
         ],
       },
     ],
-    quiz: [
-      {
-        id: 'q-eng-m1-1',
-        question: 'My uncle is ___ engineer and his wife is ___ nurse.',
-        options: ['a / a', 'an / a', 'an / an', 'a / an'],
-        correctIndex: 1,
-        explanation: '"engineer" bắt đầu bằng nguyên âm /e/ → dùng "an"; "nurse" bắt đầu bằng phụ âm /n/ → dùng "a".',
-      },
-      {
-        id: 'q-eng-m1-2',
-        question: 'Chọn câu đúng ngữ pháp với trạng từ chỉ tần suất:',
-        options: [
-          'He gets usually up early.',
-          'He usually gets up early.',
-          'She is late often for class.',
-          'She can sings very well.',
-        ],
-        correctIndex: 1,
-        explanation: 'Trạng từ tần suất (usually) đứng trước động từ thường (gets) và sau To Be.',
-      },
-      {
-        id: 'q-eng-m1-3',
-        question: 'They often ___ swimming on hot summer days.',
-        options: ['play', 'do', 'go', 'make'],
-        correctIndex: 2,
-        explanation: 'Cụm cố định: go + V-ing (go swimming, go jogging).',
-      },
-    ],
+    quiz: [],
   },
 
   /* ------------------------------------------------------------------------ */
@@ -399,15 +345,15 @@ export const englishModules1to3: Chapter[] = [
   {
     id: 'eng-m2',
     number: 'Module 2 (Units 3–4)',
-    title: 'Places, Directions, Food & Drink',
+    title: 'Places, Food & Drink',
     description:
-      'There is/are, a/an/some/any, giới từ nơi chốn, chỉ đường, danh từ đếm được/không đếm được & Should.',
+      'Địa điểm thành phố, chỉ đường, There is/are, giới từ vị trí, a/an/some/any, How much/How many và Should/Shouldn’t.',
     lessons: [
       {
         id: 'eng-u3',
         title: 'Unit 3: Places',
-        duration: '20 phút',
-        subtitle: 'City Places, There is/are, Prepositions & Giving Directions',
+        duration: '25 phút',
+        subtitle: 'Places in Town, Prepositions, There is/are & Giving Directions',
         blocks: [
           {
             type: 'english-unit',
@@ -416,111 +362,106 @@ export const englishModules1to3: Chapter[] = [
               title: 'Places',
               pages: 'Trang 24–34',
               warmUp:
-                'Mô tả địa điểm trong thành phố, đồ vật trong nhà, dùng There is/There are với a/an/some/any và chỉ đường lịch sự.',
+                'Mô tả địa điểm trong thành phố và đồ vật trong phòng; sử dụng There is/There are, 8 giới từ chỉ vị trí và mẫu câu hỏi/chỉ đường.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Places & Opposite Adjectives',
+                  title: 'Vocabulary 1: Places in Town & Opposite Adjectives (Trang 24–25)',
                   items: [
-                    { word: 'library', pos: 'n', meaning: 'thư viện', example: 'The library is opposite the bank.', emoji: '📚' },
-                    { word: 'post office', pos: 'n', meaning: 'bưu điện', example: 'I need to send a parcel at the post office.', emoji: '📮' },
-                    { word: 'train station', pos: 'n', meaning: 'ga tàu hỏa', example: 'Turn left at the train station.', emoji: '🚉' },
-                    { word: 'shopping mall', pos: 'n', meaning: 'trung tâm thương mại', example: 'There is a big shopping mall downtown.', emoji: '🏬' },
-                    { word: 'expensive ↔ cheap', pos: 'adj', meaning: 'đắt ↔ rẻ', example: 'That hotel is expensive, not cheap.', emoji: '💸' },
-                    { word: 'busy ↔ quiet', pos: 'adj', meaning: 'đông đúc, nhộn nhịp ↔ yên tĩnh', example: 'The street is busy in the morning.', emoji: '🏙️' },
+                    { word: 'cinema / bank / hotel / library', pos: 'n', meaning: 'rạp chiếu phim / ngân hàng / khách sạn / thư viện', example: 'There is a quiet library near my college.', emoji: '🏛️' },
+                    { word: 'train station / supermarket / restaurant', pos: 'n', meaning: 'ga tàu / siêu thị / nhà hàng', example: 'The supermarket is opposite the post office.', emoji: '🚉' },
+                    { word: 'post office / coffee shop / shopping mall', pos: 'n', meaning: 'bưu điện / quán cà phê / trung tâm mua sắm', example: 'Let’s meet at the coffee shop.', emoji: '☕' },
+                    { word: 'expensive ↔ cheap', pos: 'adj', meaning: 'đắt ↔ rẻ', example: 'Seafood here is fresh and cheap.', emoji: '🏷️' },
+                    { word: 'busy ↔ quiet', pos: 'adj', meaning: 'nhộn nhịp ↔ yên tĩnh', example: 'The street is busy during rush hour.', emoji: '🏙️' },
+                    { word: 'great ↔ terrible / friendly ↔ unfriendly / exciting ↔ boring', pos: 'adj', meaning: 'tuyệt vời ↔ tệ / thân thiện ↔ không thân thiện / thú vị ↔ nhàm chán', example: 'Local people are very friendly.', emoji: '😊' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Things in a House & Prepositions',
+                  title: 'Vocabulary 2: Bedroom & Living Room Objects (Trang 33–34)',
                   items: [
-                    { word: 'armchair', pos: 'n', meaning: 'ghế bành', example: 'There is an armchair near the window.', emoji: '🛋️' },
-                    { word: 'carpet', pos: 'n', meaning: 'thảm trải sàn', example: 'The carpet is under the coffee table.', emoji: '🧶' },
-                    { word: 'pillow', pos: 'n', meaning: 'cái gối', example: 'There are two pillows on the bed.', emoji: '🛏️' },
-                    { word: 'lamp', pos: 'n', meaning: 'đèn bàn/đèn ngủ', example: 'The lamp is next to the bed.', emoji: '💡' },
-                    { word: 'between / opposite / behind', pos: 'prep', meaning: 'ở giữa / đối diện / phía sau', example: 'The cafe is between the bank and the hotel.', emoji: '📍' },
+                    { word: 'bed / pillow / carpet / lamp', pos: 'n', meaning: 'giường / gối / thảm trải sàn / đèn bàn', example: 'There is a lamp on the table next to my bed.', emoji: '🛏️' },
+                    { word: 'chair / armchair / table / wall', pos: 'n', meaning: 'ghế / ghế bành / bàn / bức tường', example: 'There are two posters on the wall.', emoji: '🪑' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. There is / There are & a / an / some / any',
+                  title: '1. There is / There are & a / an / some / any (Trang 26–27)',
                   summary:
-                    'Dùng để nói có cái gì ở đâu. Khẳng định dùng some; phủ định & câu hỏi dùng any.',
+                    'Dùng để nói có cái gì ở đâu. Chú ý quy tắc dùng some (khẳng định) và any (phủ định, nghi vấn).',
                   table: {
-                    headers: ['Loại danh từ', 'Khẳng định (+)', 'Phủ định (-)', 'Nghi vấn (?)'],
+                    headers: ['Cấu trúc', 'Danh từ số ít / không đếm được', 'Danh từ số nhiều'],
                     rows: [
-                      ['Số ít', 'There is a / an + N', 'There isn’t a / an + N', 'Is there a / an + N?'],
-                      ['Số nhiều', 'There are some + Ns', 'There aren’t any + Ns', 'Are there any + Ns?'],
-                      ['Không đếm được', 'There is some + N', 'There isn’t any + N', 'Is there any + N?'],
+                      ['Khẳng định (+)', 'There is a / an / some...', 'There are some / two...'],
+                      ['Phủ định (-)', 'There isn’t a / an / any...', 'There aren’t any...'],
+                      ['Nghi vấn (?)', 'Is there a / an / any...?', 'Are there any...?'],
                     ],
                   },
                 },
                 {
-                  title: '2. Prepositions of Place & Giving Directions',
-                  summary:
-                    'Giới từ vị trí: in, on, under, near, in front of, behind, opposite, between ... and ...',
-                  notes: [
-                    'Chỉ đường: Go along / Go straight on (đi thẳng), Go past (đi qua), Go through (đi xuyên qua), Turn left / Turn right (rẽ trái/phải).',
-                    'Hỏi đường: Excuse me, how can I get to the...? / Is there a bank near here?',
-                  ],
+                  title: '2. Prepositions of Place (8 Giới từ vị trí — Trang 27–28)',
+                  summary: 'Xác định vị trí đồ vật và địa điểm trên bản đồ.',
+                  table: {
+                    headers: ['Giới từ', 'Nghĩa', 'Ví dụ'],
+                    rows: [
+                      ['in / on / under', 'trong / trên / dưới', 'The keys are on the table; the shoes are under the bed.'],
+                      ['in front of ↔ behind', 'phía trước ↔ phía sau', 'The car is in front of the house.'],
+                      ['between / near / opposite', 'ở giữa / gần / đối diện', 'The bank is between the hotel and the café.'],
+                    ],
+                  },
                 },
               ],
+              listening: {
+                title: 'Listening: Uyen’s New Bedroom & Cleaning Up (Trang 28–29)',
+                instruction: 'Nghe hội thoại về phòng ngủ mới của Uyên và lúc Alex giúp Uyên tìm đồ vật bị thất lạc.',
+                transcript: [
+                  'Alex: Wow, Uyen, your new bedroom is nice, but it’s a bit messy! Where are your magazines?',
+                  'Uyen: Oh, they are on the floor under the bed.',
+                  'Alex: What about the remote control for the TV?',
+                  'Uyen: I think it’s between the pillows on the sofa.',
+                  'Alex: And look, your keys are in front of the lamp, and your baseball cap is behind the door!',
+                  'Uyen: Thanks, Alex! Can you also find my glasses and my belt? My glasses are on the desk and my belt is in the armchair.',
+                ],
+                exercises: [
+                  {
+                    title: 'Task: Locate Uyen’s items',
+                    items: [
+                      { prompt: 'Where are Uyen’s magazines?', options: ['On the desk', 'Under the bed', 'In the bag', 'On the wall'], answer: 1, explain: 'Trong hội thoại: "they are on the floor under the bed".' },
+                      { prompt: 'Where is the remote control?', options: ['Between the pillows', 'Behind the door', 'Under the chair', 'In the kitchen'], answer: 0, explain: 'Trong bài: "between the pillows on the sofa".' },
+                      { prompt: 'Where are Uyen’s keys?', options: ['In front of the lamp', 'On the bed', 'Behind the TV', 'Next to the window'], answer: 0, explain: 'Trong bài: "your keys are in front of the lamp".' },
+                      { prompt: 'Where is the baseball cap?', options: ['On the carpet', 'Behind the door', 'In the drawer', 'On the table'], answer: 1, explain: 'Trong bài: "your baseball cap is behind the door".' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: Da Nang City — A Worth-Living City in Vietnam',
+                title: 'Reading: Da Nang City — A Worth-Living City in Vietnam (Trang 32–33)',
                 paragraphs: [
-                  'Da Nang is one of the most popular coastal cities in central Vietnam. It is famous for clean streets, modern bridges like the Dragon Bridge, and beautiful beaches such as My Khe Beach.',
-                  'Tourists also love visiting Ngu Hanh Son (Marble Mountains) and enjoying fresh seafood at reasonable prices. Local people in Da Nang are well-known for being honest, helpful, and friendly.',
+                  'Da Nang is one of the cleanest and most modern coastal cities in central Vietnam. Visitors love walking across the famous Dragon Bridge, which breathes fire and water on weekend nights, and relaxing on My Khe Beach with its white sand and clear blue water.',
+                  'Besides beaches, tourists can explore Ngu Hanh Son (Marble Mountains), go shopping at local markets, or play golf and tennis at modern resorts. Da Nang is also well-known for fresh, delicious seafood at reasonable prices. Best of all, the people here are honest, warm, and friendly.',
                 ],
                 questions: [
-                  {
-                    prompt: 'Where is Da Nang located?',
-                    options: ['In northern Vietnam', 'In central Vietnam', 'In southern Vietnam', 'On an island'],
-                    answer: 1,
-                    explain: 'Trong bài: "in central Vietnam".',
-                  },
-                  {
-                    prompt: 'Which famous bridge is mentioned in the text?',
-                    options: ['Golden Gate Bridge', 'Long Bien Bridge', 'Dragon Bridge', 'My Thuan Bridge'],
-                    answer: 2,
-                    explain: 'Bài đọc nhắc tới "modern bridges like the Dragon Bridge".',
-                  },
-                  {
-                    prompt: 'How are the local people in Da Nang described?',
-                    options: ['Quiet and shy', 'Busy and stressed', 'Honest, helpful, and friendly', 'Strict and serious'],
-                    answer: 2,
-                    explain: '"honest, helpful, and friendly".',
-                  },
+                  { prompt: 'What is special about Dragon Bridge on weekend nights?', options: ['It closes to cars', 'It breathes fire and water', 'It has a night market on top', 'It turns off all lights'], answer: 1, explain: 'Đoạn 1: "breathes fire and water on weekend nights".' },
+                  { prompt: 'What is My Khe Beach famous for?', options: ['Big shopping malls', 'White sand and clear blue water', 'Old train stations', 'Snowy mountains'], answer: 1, explain: 'Đoạn 1: "white sand and clear blue water".' },
+                  { prompt: 'How are the people in Da Nang described?', options: ['Busy and quiet', 'Honest, warm, and friendly', 'Shy and serious', 'Unfriendly'], answer: 1, explain: 'Đoạn 2: "honest, warm, and friendly".' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Hỏi & Chỉ đường',
+                speakingTitle: 'Speaking: Giving Directions (Chỉ đường — Trang 30–31)',
                 phrases: [
-                  { en: 'Excuse me, is there a post office near here?', vi: 'Xin lỗi, gần đây có bưu điện nào không?' },
-                  { en: 'Go along this street and turn right at the traffic lights.', vi: 'Đi dọc đường này rồi rẽ phải ở đèn giao thông.' },
-                  { en: 'It’s opposite the supermarket, next to the coffee shop.', vi: 'Nó ở đối diện siêu thị, cạnh quán cà phê.' },
+                  { en: 'Excuse me, how can I get to the post office?', vi: 'Xin lỗi, làm sao để tôi đi tới bưu điện?' },
+                  { en: 'Go along this street and go past the bank.', vi: 'Đi dọc theo con đường này và đi qua ngân hàng.' },
+                  { en: 'Turn left at the traffic lights. It’s opposite the supermarket.', vi: 'Rẽ trái ở đèn giao thông. Nó nằm đối diện siêu thị.' },
                 ],
-                writingPrompt: 'Mô tả phòng ngủ hoặc khu phố nơi bạn sống bằng There is / There are (4–5 câu).',
+                writingPrompt: 'Mô tả khu phố hoặc căn phòng của bạn (dùng There is/are và giới từ vị trí).',
                 sample:
-                  'My bedroom is small but very quiet. There is a comfortable bed near the window and a desk next to the wall. There are some books on the shelf, and there is a small lamp on the table.',
+                  'My bedroom is small but clean and quiet. There is a comfortable bed near the window. On the desk, there is a lamp and my laptop. Opposite my bed, there is a bookshelf with many English books.',
               },
               drills: [
-                {
-                  prompt: '___ any supermarkets near your college?',
-                  options: ['Is there', 'Are there', 'There are', 'There is'],
-                  answer: 1,
-                  explain: '"supermarkets" số nhiều + câu hỏi → Are there.',
-                },
-                {
-                  prompt: 'The bank is ___ the post office and the hotel.',
-                  options: ['opposite', 'between', 'under', 'behind'],
-                  answer: 1,
-                  explain: 'Cấu trúc "between A and B" (ở giữa A và B).',
-                },
-                {
-                  prompt: 'There isn’t ___ milk left in the fridge.',
-                  options: ['some', 'a', 'any', 'many'],
-                  answer: 2,
-                  explain: 'Câu phủ định với danh từ không đếm được → dùng any.',
-                },
+                { prompt: '___ a post office near your house?', options: ['Are there', 'Is there', 'There is', 'Have there'], answer: 1, explain: '"a post office" là danh từ số ít → Is there.' },
+                { prompt: 'There aren’t ___ cinemas in this small village.', options: ['some', 'a', 'any', 'an'], answer: 2, explain: 'Câu phủ định dùng "any" với danh từ số nhiều.' },
+                { prompt: 'The pharmacy is ___ the bank and the bakery.', options: ['opposite', 'between', 'under', 'in'], answer: 1, explain: 'Cấu trúc "between A and B" (ở giữa A và B).' },
+                { prompt: 'Go ___ the street and turn right at the corner.', options: ['along', 'under', 'between', 'on'], answer: 0, explain: 'Chỉ đường: go along the street (đi dọc theo đường).' },
+                { prompt: 'This restaurant is too ___. Let’s find a cheaper one.', options: ['cheap', 'quiet', 'expensive', 'friendly'], answer: 2, explain: 'Tìm quán rẻ hơn ("cheaper") → quán này quá đắt (expensive).' },
               ],
             },
           },
@@ -529,8 +470,8 @@ export const englishModules1to3: Chapter[] = [
       {
         id: 'eng-u4',
         title: 'Unit 4: Food and Drink',
-        duration: '20 phút',
-        subtitle: 'Menu, Countable/Uncountable, How much/many & Should',
+        duration: '25 phút',
+        subtitle: 'Countable/Uncountable, How much/many & Should/Shouldn’t',
         blocks: [
           {
             type: 'english-unit',
@@ -539,163 +480,133 @@ export const englishModules1to3: Chapter[] = [
               title: 'Food and Drink',
               pages: 'Trang 35–43',
               warmUp:
-                'Gọi món theo thực đơn nhà hàng, phân biệt danh từ đếm được và không đếm được, hỏi số lượng với How much / How many và đưa ra lời khuyên bằng Should / Shouldn’t.',
+                'Phân loại thực phẩm & đồ uống; phân biệt danh từ đếm được / không đếm được, đặt câu hỏi với How much / How many và đưa ra lời khuyên với Should / Shouldn’t.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Food & Seafood',
+                  title: 'Vocabulary 1: Food Groups (Trang 35–36)',
                   items: [
-                    { word: 'beefsteak', pos: 'n', meaning: 'bít tết bò', example: 'I’d like a medium beefsteak, please.', emoji: '🥩' },
-                    { word: 'prawn', pos: 'n', meaning: 'tôm', example: 'Grilled prawns are delicious.', emoji: '🦐' },
-                    { word: 'salmon', pos: 'n', meaning: 'cá hồi', example: 'Salmon is rich in omega-3.', emoji: '🍣' },
-                    { word: 'mushroom', pos: 'n', meaning: 'nấm', example: 'Add some mushrooms to the soup.', emoji: '🍄' },
-                    { word: 'cheese / butter', pos: 'n (U)', meaning: 'phô mai / bơ (không đếm được)', example: 'Do we have any cheese?', emoji: '🧀' },
+                    { word: 'fish / salmon / prawn', pos: 'n', meaning: 'cá / cá hồi / tôm', example: 'Grilled salmon is healthy.', emoji: '🐟' },
+                    { word: 'beefsteak / chicken', pos: 'n', meaning: 'bít tết bò / thịt gà', example: 'I’d like chicken with rice.', emoji: '🍗' },
+                    { word: 'cheese / butter', pos: 'n', meaning: 'phô mai / bơ', example: 'Do we have any butter for the bread?', emoji: '🧀' },
+                    { word: 'bananas / oranges / carrots / potatoes / mushrooms', pos: 'n', meaning: 'chuối / cam / cà rốt / khoai tây / nấm', example: 'Eat more carrots and oranges.', emoji: '🥕' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Drinks & Menu Sections',
+                  title: 'Vocabulary 2: Drinks (Trang 36)',
                   items: [
-                    { word: 'lemon juice', pos: 'n (U)', meaning: 'nước chanh', example: 'A glass of fresh lemon juice, please.', emoji: '🍋' },
-                    { word: 'smoothie', pos: 'n', meaning: 'sinh tố', example: 'Mango smoothies are very popular.', emoji: '🥤' },
-                    { word: 'mineral water', pos: 'n (U)', meaning: 'nước khoáng', example: 'You should drink more mineral water.', emoji: '💧' },
-                    { word: 'main course / dessert', pos: 'n', meaning: 'món chính / món tráng miệng', example: 'What would you like for dessert?', emoji: '🍨' },
+                    { word: 'lemon juice / smoothies / mineral water', pos: 'n', meaning: 'nước chanh / sinh tố / nước khoáng', example: 'A glass of lemon juice, please.', emoji: '🥤' },
+                    { word: 'tea / coffee / soft drinks / beer / wine', pos: 'n', meaning: 'trà / cà phê / nước ngọt / bia / rượu vang', example: 'You shouldn’t drink too many soft drinks.', emoji: '☕' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. Countable vs Uncountable Nouns & How much / How many',
+                  title: '1. Countable vs Uncountable & How much / How many (Trang 37–40)',
                   summary:
-                    'Danh từ đếm được có dạng số ít/số nhiều (an apple, two carrots); danh từ không đếm được không có số nhiều và luôn chia động từ số ít (water, sugar, butter, coffee).',
+                    'Danh từ đếm được (banana, carrot, egg, apple) có dạng số nhiều (-s/-es); danh từ không đếm được (cheese, butter, rice, milk, coffee) luôn ở số ít.',
                   table: {
                     headers: ['Từ hỏi', 'Loại danh từ', 'Ví dụ'],
                     rows: [
-                      ['How many + Ns', 'Đếm được số nhiều', 'How many potatoes do we need?'],
-                      ['How much + N', 'Không đếm được / Hỏi giá tiền', 'How much sugar is there? / How much is this?'],
+                      ['How many + N(s/es)...?', 'Danh từ đếm được số nhiều', 'How many eggs do we need?'],
+                      ['How much + N(không đếm được)...?', 'Danh từ không đếm được / hỏi giá', 'How much milk is there in the fridge?'],
                     ],
                   },
                 },
                 {
-                  title: '2. Should / Shouldn’t (Lời khuyên sức khỏe & ăn uống)',
+                  title: '2. Giving Advice: Should / Shouldn’t (Trang 42–43)',
                   summary:
-                    'Dùng cho mọi chủ ngữ, theo sau là động từ nguyên mẫu không to.',
+                    'Hội thoại Frank & Susan: Frank ăn quá nhiều đồ ăn nhanh nên mệt → Susan khuyên dùng "should / shouldn’t + V nguyên mẫu".',
                   table: {
-                    headers: ['Cấu trúc', 'Ý nghĩa', 'Ví dụ'],
+                    headers: ['Dạng', 'Công thức', 'Ví dụ'],
                     rows: [
-                      ['S + should + V', 'Nên làm gì', 'You should eat more vegetables.'],
-                      ['S + shouldn’t + V', 'Không nên làm gì', 'You shouldn’t eat too much fast food.'],
-                      ['Should + S + V?', 'Hỏi xin lời khuyên', 'Should I drink coffee at night?'],
+                      ['Khuyên nên làm', 'S + should + V', 'You should drink more mineral water.'],
+                      ['Khuyên không nên', 'S + shouldn’t + V', 'You shouldn’t eat fast food every day.'],
                     ],
                   },
                 },
               ],
+              listening: {
+                title: 'Listening: Uyen & Carey — Food Preferences & Shopping (Trang 38)',
+                instruction: 'Nghe đoạn trao đổi về sở thích ăn uống và danh sách đi chợ của Uyên và Carey.',
+                transcript: [
+                  'Carey: Uyen, do you like seafood like prawns and salmon?',
+                  'Uyen: Yes, I love prawns, and I eat fruit like bananas and oranges every day. What about you?',
+                  'Carey: I prefer chicken and potatoes, and I always drink green tea instead of soft drinks.',
+                  'Uyen: Let’s buy two kilos of carrots, some cheese, and a bottle of mineral water for our picnic.',
+                ],
+                exercises: [
+                  {
+                    title: 'True or False: Food & Shopping',
+                    items: [
+                      { prompt: 'Uyen loves prawns and eats fruit every day.', options: ['True', 'False'], answer: 0, explain: 'Uyen nói: "I love prawns, and I eat fruit... every day".' },
+                      { prompt: 'Carey prefers soft drinks to green tea.', options: ['True', 'False'], answer: 1, explain: 'Carey luôn uống trà xanh thay vì nước ngọt ("green tea instead of soft drinks").' },
+                      { prompt: 'They plan to buy two kilos of carrots and a bottle of mineral water.', options: ['True', 'False'], answer: 0, explain: 'Đúng với danh sách đi chợ ở cuối hội thoại.' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: Restaurant Menu & Frank–Susan Dialogue',
+                title: 'Reading: Restaurant Menu (Trang 41–42)',
                 paragraphs: [
-                  'GREEN GARDEN RESTAURANT MENU — Main Courses: Grilled Beefsteak (180,000 VND), Fried Salmon with Butter (165,000 VND), Chicken & Mushroom Noodles (85,000 VND). Desserts & Fruit: Fresh Oranges (40,000 VND), Banana Cake (50,000 VND). Drinks: Lemon Juice (35,000 VND), Mango Smoothie (45,000 VND), Mineral Water (20,000 VND).',
-                  'In the conversation, Susan advises Frank: "You eat hamburgers and soft drinks every day. You shouldn’t eat so much fast food! You should eat more fruit, vegetables, and drink mineral water instead."',
+                  'MAIN COURSES: Beefsteak with chips (65,000 VND) | Grilled Chicken & Rice (45,000 VND) | Fried Salmon with vegetables (60,000 VND) | Seafood Noodles (40,000 VND).',
+                  'DESSERTS & FRUIT: Chocolate Cake (25,000 VND) | Vanilla Ice-cream (15,000 VND) | Fresh Fruit Salad (20,000 VND) | Mixed Seasonal Fruit Plate (40,000 VND).',
+                  'DRINKS: Mineral Water (10,000 VND) | Fresh Lemon Juice (20,000 VND) | Mango Smoothie (35,000 VND) | Hot Tea / Iced Coffee (15,000 VND).',
                 ],
                 questions: [
-                  {
-                    prompt: 'How much are Grilled Beefsteak and a Mango Smoothie in total?',
-                    options: ['215,000 VND', '225,000 VND', '200,000 VND', '230,000 VND'],
-                    answer: 1,
-                    explain: '180,000 + 45,000 = 225,000 VND.',
-                  },
-                  {
-                    prompt: 'What does Susan say Frank shouldn’t do?',
-                    options: [
-                      'Drink mineral water',
-                      'Eat so much fast food',
-                      'Eat fruit and vegetables',
-                      'Order salmon',
-                    ],
-                    answer: 1,
-                    explain: 'Susan nói: "You shouldn’t eat so much fast food!"',
-                  },
+                  { prompt: 'Which main course is the most expensive?', options: ['Seafood Noodles', 'Grilled Chicken & Rice', 'Beefsteak with chips', 'Fried Salmon'], answer: 2, explain: 'Beefsteak with chips có giá 65,000 VND — cao nhất.' },
+                  { prompt: 'How much are a Mango Smoothie and a Mineral Water together?', options: ['35,000 VND', '45,000 VND', '50,000 VND', '55,000 VND'], answer: 1, explain: '35,000 + 10,000 = 45,000 VND.' },
+                  { prompt: 'True or False: Vanilla Ice-cream costs more than Chocolate Cake.', options: ['True', 'False'], answer: 1, explain: 'Kem 15,000 VND rẻ hơn bánh sô-cô-la 25,000 VND.' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Gọi món & Khuyên về ăn uống',
+                speakingTitle: 'Speaking: Ordering Food & Giving Health Advice',
                 phrases: [
-                  { en: 'Are you ready to order? — Yes, I’d like the fried salmon, please.', vi: 'Quý khách sẵn sàng gọi món chưa? — Vâng, cho tôi cá hồi chiên.' },
-                  { en: 'How much is a glass of lemon juice?', vi: 'Một ly nước chanh giá bao nhiêu?' },
-                  { en: 'You shouldn’t drink too many soft drinks.', vi: 'Bạn không nên uống quá nhiều nước ngọt có gas.' },
+                  { en: 'What would you like for your main course? — Grilled chicken, please.', vi: 'Bạn muốn dùng món chính gì? — Cho tôi gà nướng.' },
+                  { en: 'I have a stomachache. — You shouldn’t eat spicy food.', vi: 'Tôi bị đau bụng. — Bạn không nên ăn đồ cay.' },
                 ],
-                writingPrompt: 'Viết 4 lời khuyên ăn uống lành mạnh dùng should / shouldn’t.',
+                writingPrompt: 'Đưa ra 4 lời khuyên ăn uống lành mạnh cho bạn bè bằng Should / Shouldn’t.',
                 sample:
-                  'To stay healthy, we should eat plenty of fruit and vegetables every day. We should drink at least two liters of water. We shouldn’t eat too much fast food or drink sugary soft drinks at night.',
+                  'To stay healthy, you should eat fresh vegetables and fruit every day. You should drink at least two liters of mineral water. You shouldn’t eat too much fast food, and you shouldn’t drink soft drinks late at night.',
               },
               drills: [
-                {
-                  prompt: '___ butter do we need for the cake?',
-                  options: ['How many', 'How much', 'How often', 'How long'],
-                  answer: 1,
-                  explain: 'Butter (bơ) không đếm được → dùng How much.',
-                },
-                {
-                  prompt: 'You have a stomachache. You ___ eat spicy food tonight.',
-                  options: ['should', 'shouldn’t', 'should to', 'don’t should'],
-                  answer: 1,
-                  explain: 'Đau bụng thì không nên ăn đồ cay → shouldn’t.',
-                },
-                {
-                  prompt: 'Danh từ nào sau đây là danh từ ĐẾM ĐƯỢC?',
-                  options: ['cheese', 'mineral water', 'carrot', 'butter'],
-                  answer: 2,
-                  explain: 'Carrot (cà rốt) đếm được (one carrot, two carrots); cheese, water, butter không đếm được.',
-                },
+                { prompt: 'How ___ butter do you need for this cake?', options: ['many', 'much', 'any', 'some'], answer: 1, explain: 'Butter là danh từ không đếm được → How much.' },
+                { prompt: 'How ___ carrots are there in the basket?', options: ['much', 'many', 'is', 'any'], answer: 1, explain: 'Carrots là danh từ đếm được số nhiều → How many.' },
+                { prompt: 'Which word is UNCOUNTABLE?', options: ['banana', 'carrot', 'cheese', 'egg'], answer: 2, explain: 'Cheese (phô mai) là danh từ không đếm được.' },
+                { prompt: 'You look tired. You ___ go to bed early tonight.', options: ['shouldn’t', 'should', 'can’t', 'mustn’t'], answer: 1, explain: 'Lời khuyên nên làm → should.' },
+                { prompt: 'Error correction: "How many rice do we have?" → Sửa thành:', options: ['How much rice', 'How many rices', 'How much rices', 'No error'], answer: 0, explain: 'Rice không đếm được nên phải dùng How much rice.' },
               ],
             },
           },
         ],
       },
       {
-        id: 'eng-r34',
-        title: 'Review & Expansion: Units 3 & 4',
-        duration: '15 phút',
-        subtitle: 'Tổng ôn There is/are, some/any, much/many & How much/many (Trang 44–46)',
+        id: 'eng-r2',
+        title: 'Review & Expansion: Units 3–4',
+        duration: '20 phút',
+        subtitle: 'Tổng hợp There is/are, some/any, How much/How many (Trang 44–46)',
         blocks: [
           {
             type: 'english-review',
             data: {
-              title: 'Review & Expansion — Units 3 & 4',
+              title: 'Review & Expansion 3 & 4 (Drills A–G)',
               pages: 'Trang 44–46',
-              covers: 'Drills A–G: There is/are, some/any, much/many và câu hỏi How much/How many + is/are there.',
+              covers: 'Ôn tập There is/are, some/any, trật tự câu hỏi và How much/How many.',
               drills: [
                 {
-                  section: 'Drills A–D: There is/are & Some/Any',
-                  instruction: 'Chọn dạng đúng của There is/are và từ định lượng.',
+                  section: 'Part A–D: There is/are & Some/Any',
+                  instruction: 'Chọn đáp án đúng hoàn thành câu.',
                   items: [
-                    {
-                      prompt: 'There ___ some fresh oranges in the basket, but there ___ any bananas.',
-                      options: ['is / isn’t', 'are / aren’t', 'are / isn’t', 'is / aren’t'],
-                      answer: 1,
-                      explain: 'Oranges và bananas đều là danh từ số nhiều → are / aren’t.',
-                    },
-                    {
-                      prompt: 'Would you like ___ tea? — Yes, please.',
-                      options: ['any', 'many', 'some', 'a'],
-                      answer: 2,
-                      explain: 'Trong lời mời lịch sự ("Would you like...?"), dùng "some" thay vì "any".',
-                    },
+                    { prompt: '___ two armchairs and a small table in the living room.', options: ['There is', 'There are', 'Is there', 'Are there'], answer: 1, explain: '"two armchairs" số nhiều → There are.' },
+                    { prompt: 'Is there ___ orange juice in the fridge?', options: ['some', 'a', 'any', 'many'], answer: 2, explain: 'Câu hỏi với danh từ không đếm được → any.' },
+                    { prompt: 'Order: any / aren’t / there / mushrooms / the pizza / on', options: ['There aren’t any mushrooms on the pizza.', 'There any aren’t mushrooms on the pizza.', 'Aren’t there any mushrooms on the pizza.', 'There mushrooms aren’t any on the pizza.'], answer: 0, explain: 'Câu phủ định: There aren’t any + N(s) + nơi chốn.' },
                   ],
                 },
                 {
-                  section: 'Drills E–G: How much / How many + is/are there',
-                  instruction: 'Hoàn thành câu hỏi số lượng chính xác.',
+                  section: 'Part E–G: How much / How many + is/are there',
+                  instruction: 'Phân biệt danh từ đếm được và không đếm được.',
                   items: [
-                    {
-                      prompt: '___ bottles of mineral water ___ in the fridge?',
-                      options: ['How much / is there', 'How many / are there', 'How many / is there', 'How much / are there'],
-                      answer: 1,
-                      explain: '"bottles" là danh từ đếm được số nhiều → How many ... are there.',
-                    },
-                    {
-                      prompt: '___ coffee ___ in the jar?',
-                      options: ['How many / is there', 'How much / are there', 'How much / is there', 'How many / are there'],
-                      answer: 2,
-                      explain: '"coffee" không đếm được → How much ... is there.',
-                    },
+                    { prompt: 'How ___ sugar ___ in your coffee?', options: ['many / are there', 'much / is there', 'much / are there', 'many / is there'], answer: 1, explain: 'Sugar không đếm được → How much sugar is there.' },
+                    { prompt: 'How ___ students ___ in your English class?', options: ['many / are there', 'much / is there', 'many / is there', 'much / are there'], answer: 0, explain: 'Students đếm được số nhiều → How many students are there.' },
                   ],
                 },
               ],
@@ -704,29 +615,7 @@ export const englishModules1to3: Chapter[] = [
         ],
       },
     ],
-    quiz: [
-      {
-        id: 'q-eng-m2-1',
-        question: '___ sugar do you need for this cake?',
-        options: ['How many', 'How much', 'How long', 'How often'],
-        correctIndex: 1,
-        explanation: 'Sugar (đường) là danh từ không đếm được nên dùng How much.',
-      },
-      {
-        id: 'q-eng-m2-2',
-        question: 'The library is right ___ the bank. You just need to cross the street.',
-        options: ['under', 'opposite', 'between', 'in'],
-        correctIndex: 1,
-        explanation: 'Qua đường là tới → đối diện (opposite).',
-      },
-      {
-        id: 'q-eng-m2-3',
-        question: 'You look tired. You ___ go to bed early tonight.',
-        options: ['should', 'shouldn’t', 'can’t', 'mustn’t'],
-        correctIndex: 0,
-        explanation: 'Lời khuyên nên đi ngủ sớm → should.',
-      },
-    ],
+    quiz: [],
   },
 
   /* ------------------------------------------------------------------------ */
@@ -737,13 +626,13 @@ export const englishModules1to3: Chapter[] = [
     number: 'Module 3 (Units 5–6)',
     title: 'Special Occasions & Vacation',
     description:
-      'Ngoại hình, trang phục, Present Continuous vs Present Simple, Past Simple (Be, Can, Regular & Irregular Verbs) và Review 5–6.',
+      'Present Continuous, mô tả ngoại hình/trang phục, Halloween & Tết, Past Simple (was/were, V-ed/V2) và 20 động từ bất quy tắc.',
     lessons: [
       {
         id: 'eng-u5',
         title: 'Unit 5: Special Occasions',
-        duration: '20 phút',
-        subtitle: 'Appearance, Clothes, Present Continuous & Tet in Vietnam',
+        duration: '25 phút',
+        subtitle: 'Appearance, Clothes, Present Continuous & Festivals',
         blocks: [
           {
             type: 'english-unit',
@@ -752,106 +641,95 @@ export const englishModules1to3: Chapter[] = [
               title: 'Special Occasions',
               pages: 'Trang 47–54',
               warmUp:
-                'Miêu tả ngoại hình, trang phục & màu sắc trong các dịp lễ hội; phân biệt Present Simple (thói quen) và Present Continuous (đang diễn ra).',
+                'Mô tả ngoại hình (have/be), trang phục & màu sắc; phân biệt Hiện tại đơn và Hiện tại tiếp diễn, tìm hiểu lễ hội Halloween và Tết Nguyên Đán.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Describing Appearance',
+                  title: 'Vocabulary 1: Describing Appearance (Trang 47)',
                   items: [
-                    { word: 'straight black hair', pos: 'phr', meaning: 'tóc đen thẳng (have)', example: 'She has long straight black hair.', emoji: '💇' },
-                    { word: 'curly / blond hair', pos: 'phr', meaning: 'tóc xoăn / tóc vàng hoe (have)', example: 'He has short curly hair.', emoji: '👱' },
-                    { word: 'mustache / beard', pos: 'n', meaning: 'ria mép / râu quai nón (have)', example: 'My uncle has a neat mustache.', emoji: '🧔' },
-                    { word: 'bald', pos: 'adj', meaning: 'hói đầu (be)', example: 'The old man is bald.', emoji: '🧑‍🦲' },
+                    { word: 'have straight black hair / curly hair / blond hair', pos: 'v-phr', meaning: 'có tóc đen thẳng / tóc xoăn / tóc vàng hoe', example: 'She has long straight black hair.', emoji: '💇‍♀️' },
+                    { word: 'have a mustache / a beard', pos: 'v-phr', meaning: 'có ria mép / bộ râu', example: 'My uncle has a beard.', emoji: '🧔' },
+                    { word: 'be bald / tall / short / fat / thin', pos: 'adj', meaning: 'hói đầu / cao / thấp / béo / gầy', example: 'He is tall and thin.', emoji: '🧍' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Clothes & Colours',
+                  title: 'Vocabulary 2: Clothes & Colours (Trang 53)',
                   items: [
-                    { word: 'jacket / coat', pos: 'n', meaning: 'áo khoác', example: 'Put on your warm jacket.', emoji: '🧥' },
-                    { word: 'trousers / jeans', pos: 'n (pl)', meaning: 'quần tây / quần bò', example: 'He is wearing dark blue jeans.', emoji: '👖' },
-                    { word: 'scarf / gloves', pos: 'n', meaning: 'khăn quàng / găng tay', example: 'She wears a red scarf in winter.', emoji: '🧣' },
-                    { word: 'tie / dress', pos: 'n', meaning: 'cà vạt / váy liền', example: 'He is wearing a suit and a tie.', emoji: '👔' },
+                    { word: 'dress / shirt / T-shirt / jacket', pos: 'n', meaning: 'váy liền / áo sơ mi / áo phông / áo khoác', example: 'She is wearing a red dress.', emoji: '👗' },
+                    { word: 'trousers / jeans / shorts / shoes / boots', pos: 'n', meaning: 'quần tây / quần bò / quần đùi / giày / bốt', example: 'He usually wears jeans and boots.', emoji: '👖' },
+                    { word: 'hat / scarf / gloves / tie', pos: 'n', meaning: 'mũ / khăn quàng / găng tay / cà vạt', example: 'Wear a scarf when it is cold.', emoji: '🧣' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. Present Continuous (Thì Hiện tại tiếp diễn)',
+                  title: '1. Present Continuous (Thì Hiện tại tiếp diễn — Trang 48–49)',
                   summary:
-                    'Công thức: S + am / is / are + V-ing. Diễn tả hành động đang xảy ra ngay lúc nói hoặc xung quanh thời điểm nói.',
+                    'Diễn tả hành động đang xảy ra ngay tại thời điểm nói (now, right now, at the moment, at present, today, Look!, Listen!, Be quiet!).',
                   table: {
-                    headers: ['Yếu tố', 'Hiện tại đơn', 'Hiện tại tiếp diễn'],
+                    headers: ['Dạng câu', 'Công thức', 'Ví dụ'],
                     rows: [
-                      ['Công thức', 'S + V / V-s(es)', 'S + am / is / are + V-ing'],
-                      ['Dấu hiệu', 'always, usually, often, every day', 'now, right now, at the moment, at present, today, Look!, Listen!, Be quiet!'],
-                      ['Ý nghĩa', 'Thói quen, lịch trình cố định', 'Đang diễn ra lúc nói, hành động tạm thời'],
+                      ['Khẳng định (+)', 'S + am/is/are + V-ing', 'Look! They are dancing in the street.'],
+                      ['Phủ định (-)', 'S + am/is/are + not + V-ing', 'He isn’t wearing a tie today.'],
+                      ['Nghi vấn (?)', 'Am/Is/Are + S + V-ing?', 'Are you preparing for Tet now?'],
                     ],
                   },
+                },
+                {
+                  title: '2. Present Simple vs Present Continuous (Trang 52)',
+                  summary:
+                    'Hiện tại đơn dùng cho thói quen/sở thích (like, prefer, understand, want) — những động từ chỉ trạng thái không chia tiếp diễn.',
                   notes: [
-                    'Quy tắc thêm -ing: bỏ e câm (make → making), gấp đôi phụ âm cuối 1 âm tiết CVC (run → running, sit → sitting), ie → ying (lie → lying).',
+                    'Thói quen: Every year, we visit our grandparents at Tet.',
+                    'Đang diễn ra: Right now, my mother is cooking banh chung.',
                   ],
                 },
               ],
+              listening: {
+                title: 'Listening: Alex & Carey + Halloween Gap-fill (Trang 49–50)',
+                instruction: 'Nghe phần mô tả lễ hội Halloween và kế hoạch cuối tuần của Alex & Carey.',
+                transcript: [
+                  'Halloween is a popular festival on October 31st. People wear fancy costumes and watch horror movies. Many towns organize special events with traditional food and live music bands.',
+                  'Children go from house to house saying "Trick or treat!" to get sweets. Families carve pumpkin lanterns and play apple bobbing games.',
+                ],
+                exercises: [
+                  {
+                    title: 'Halloween Gap-fill (Trang 50)',
+                    items: [
+                      { prompt: 'Halloween is a popular ___ on October 31st.', options: ['festival', 'homework', 'weather', 'subject'], answer: 0, explain: 'Từ cần điền: festival (lễ hội).' },
+                      { prompt: 'People wear ___ costumes and watch ___ movies.', options: ['fancy / horror', 'boring / quiet', 'cheap / busy', 'old / short'], answer: 0, explain: 'Trong sách: fancy costumes & horror movies.' },
+                      { prompt: 'Children say "___ or treat!" and families carve pumpkin ___.', options: ['Trick / lanterns', 'Luck / chairs', 'Cake / tables', 'Gift / pillows'], answer: 0, explain: 'Cụm truyền thống: Trick or treat & pumpkin lanterns.' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: Tet in Vietnam & Halloween',
+                title: 'Reading: Tet in Vietnam (Trang 51)',
                 paragraphs: [
-                  'Tet, or Lunar New Year, is the biggest and most important traditional festival in Vietnam. Before Tet, people clean and decorate their houses with peach blossoms or apricot flowers. Families make traditional banh chung and prepare sweet candied fruit (mut).',
-                  'During Tet, people wear new clothes, visit relatives, give children lucky money in red envelopes, and go to pagodas to wish for health and good luck. Meanwhile, on Halloween (October 31st), children in Western countries dress up in costumes and go trick-or-treating.',
+                  'Tet, or Lunar New Year, is the biggest and most important festival in Vietnam. It usually takes place in late January or early February. Before Tet, people clean and decorate their houses with colorful flowers and plants such as peach blossoms and kumquat trees.',
+                  'Families prepare traditional foods like banh chung (square sticky rice cakes) and mut (candied fruit). During the holiday, people visit pagodas to pray for good luck, visit relatives, and give children lucky money in red envelopes. Many families also go to amusement parks together.',
                 ],
                 questions: [
-                  {
-                    prompt: 'What do Vietnamese people do BEFORE Tet?',
-                    options: [
-                      'Go trick-or-treating',
-                      'Clean and decorate houses, make banh chung',
-                      'Wear Halloween costumes',
-                      'Go back to work immediately',
-                    ],
-                    answer: 1,
-                    explain: 'Bài đọc: "Before Tet, people clean and decorate their houses... make traditional banh chung".',
-                  },
-                  {
-                    prompt: 'What do children receive in red envelopes during Tet?',
-                    options: ['Candies', 'Toys', 'Lucky money', 'Books'],
-                    answer: 2,
-                    explain: '"give children lucky money in red envelopes".',
-                  },
+                  { prompt: 'When does Tet usually take place?', options: ['In October', 'In late January or early February', 'In December', 'In July'], answer: 1, explain: 'Đoạn 1: "in late January or early February".' },
+                  { prompt: 'What traditional foods do families prepare for Tet?', options: ['Pizza and chips', 'Banh chung and mut', 'Beefsteak and cheese', 'Bread and butter'], answer: 1, explain: 'Đoạn 2: "banh chung and mut".' },
+                  { prompt: 'What do adults give children in red envelopes?', options: ['Books', 'Lucky money', 'Toys', 'Tickets'], answer: 1, explain: 'Đoạn 2: "give children lucky money in red envelopes".' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Tả người & Hoạt động đang diễn ra',
+                speakingTitle: 'Speaking: Special Days (Trang 50–51)',
                 phrases: [
-                  { en: 'What does she look like? — She is tall and has curly brown hair.', vi: 'Cô ấy trông thế nào? — Cô ấy cao và có mái tóc nâu xoăn.' },
-                  { en: 'What is he wearing today? — He’s wearing a white shirt and blue jeans.', vi: 'Hôm nay anh ấy mặc gì? — Áo sơ mi trắng và quần jeans xanh.' },
-                  { en: 'Listen! Someone is singing in the next room.', vi: 'Nghe kìa! Có ai đó đang hát ở phòng bên cạnh.' },
+                  { en: 'What is your favorite special occasion? — Tet and New Year’s Eve.', vi: 'Dịp đặc biệt bạn thích nhất là gì? — Tết và Giao thừa.' },
+                  { en: 'What are you wearing today? — A white shirt and blue jeans.', vi: 'Hôm nay bạn mặc gì? — Áo sơ mi trắng và quần bò xanh.' },
                 ],
-                writingPrompt: 'Viết 4–5 câu mô tả một thành viên gia đình đang làm gì ngay lúc này và đang mặc gì.',
+                writingPrompt: 'Viết đoạn ngắn mô tả một người thân (ngoại hình, trang phục đang mặc) hoặc ngày lễ bạn thích.',
                 sample:
-                  'Right now, my mother is cooking dinner in the kitchen. She is wearing a light blue dress and an apron. My father is sitting in the living room and reading a newspaper.',
+                  'My favorite festival is Tet. Right now, my family is cleaning the house and buying peach blossoms. My mother is wearing a red jacket and cooking traditional food in the kitchen.',
               },
               drills: [
-                {
-                  prompt: 'Be quiet! The baby ___ in the bedroom.',
-                  options: ['sleeps', 'is sleeping', 'slept', 'sleep'],
-                  answer: 1,
-                  explain: 'Dấu hiệu "Be quiet!" → hành động đang diễn ra → Hiện tại tiếp diễn (is sleeping).',
-                },
-                {
-                  prompt: 'She ___ straight black hair and dark brown eyes.',
-                  options: ['is', 'has', 'wears', 'does'],
-                  answer: 1,
-                  explain: 'Mô tả bộ phận cơ thể (tóc, mắt) dùng động từ "have / has".',
-                },
-                {
-                  prompt: 'My father usually ___ a tie to work, but today he ___ a T-shirt.',
-                  options: [
-                    'wears / is wearing',
-                    'is wearing / wears',
-                    'wear / is wearing',
-                    'wears / wears',
-                  ],
-                  answer: 0,
-                  explain: '"usually" → Hiện tại đơn (wears); "today" (tạm thời) → Hiện tại tiếp diễn (is wearing).',
-                },
+                { prompt: 'Listen! Someone ___ at the front door.', options: ['knocks', 'is knocking', 'knocked', 'knock'], answer: 1, explain: 'Có dấu hiệu "Listen!" → Hiện tại tiếp diễn: is knocking.' },
+                { prompt: 'My father ___ a mustache and short black hair.', options: ['is', 'has', 'have', 'are'], answer: 1, explain: 'Mô tả tóc/râu dùng động từ "have/has".' },
+                { prompt: 'He ___ tall and bald.', options: ['has', 'is', 'have', 'does'], answer: 1, explain: 'Mô tả chiều cao/hói đầu dùng To Be (is).' },
+                { prompt: 'Right now I ___ what the teacher is saying. (not understand)', options: ['am not understanding', 'don’t understand', 'doesn’t understand', 'not understand'], answer: 1, explain: '"understand" là động từ trạng thái, không chia tiếp diễn → don’t understand.' },
+                { prompt: 'What ___ your sister ___ at the moment?', options: ['does / do', 'is / doing', 'are / doing', 'do / doing'], answer: 1, explain: 'Dấu hiệu "at the moment" + "your sister" (số ít) → is ... doing.' },
               ],
             },
           },
@@ -861,7 +739,7 @@ export const englishModules1to3: Chapter[] = [
         id: 'eng-u6',
         title: 'Unit 6: Vacation',
         duration: '25 phút',
-        subtitle: 'Past Simple of Be, Can & Regular / Irregular Verbs',
+        subtitle: 'Vacation Activities, Past Simple (was/were, V-ed/V2) & Travel Items',
         blocks: [
           {
             type: 'english-unit',
@@ -870,169 +748,131 @@ export const englishModules1to3: Chapter[] = [
               title: 'Vacation',
               pages: 'Trang 55–64',
               warmUp:
-                'Kể lại kỳ nghỉ trong quá khứ: hoạt động du lịch, vật dụng mang theo, quá khứ của Be (was/were), Can (could) và động từ có quy tắc / bất quy tắc.',
+                'Kể về kỳ nghỉ trong quá khứ bằng thì Quá khứ đơn (was/were, động từ có quy tắc V-ed và 20 động từ bất quy tắc); gọi tên 8 vật dụng du lịch thiết yếu.',
               vocabSections: [
                 {
-                  title: 'Vocabulary 1: Vacation Activities',
+                  title: 'Vocabulary 1: Vacation Activities (Trang 55)',
                   items: [
-                    { word: 'go sightseeing', pos: 'v-phr', meaning: 'đi ngắm cảnh', example: 'We went sightseeing around Hanoi.', emoji: '🗺️' },
-                    { word: 'sunbathe on the beach', pos: 'v-phr', meaning: 'tắm nắng trên bãi biển', example: 'Tourists love sunbathing on My Khe Beach.', emoji: '🏖️' },
-                    { word: 'go on a guided tour', pos: 'v-phr', meaning: 'đi tour có hướng dẫn', example: 'They went on a guided tour of the museum.', emoji: '🧭' },
-                    { word: 'visit pagodas', pos: 'v-phr', meaning: 'viếng chùa', example: 'We visited Tran Quoc Pagoda.', emoji: '🏯' },
-                    { word: 'go hiking / camping', pos: 'v-phr', meaning: 'đi leo núi / cắm trại', example: 'Last summer we went camping in Dalat.', emoji: '⛺' },
+                    { word: 'go sightseeing / go camping / go hiking', pos: 'v-phr', meaning: 'đi ngắm cảnh / đi cắm trại / đi bộ đường dài', example: 'We went sightseeing around Hanoi.', emoji: '🗺️' },
+                    { word: 'sunbathe on the beach / visit pagodas', pos: 'v-phr', meaning: 'tắm nắng trên bãi biển / thăm chùa', example: 'They visited Tran Quoc Pagoda.', emoji: '🏖️' },
+                    { word: 'go on a guided tour / stay on a farm', pos: 'v-phr', meaning: 'đi tour có hướng dẫn / ở nông trại', example: 'We went on a guided city tour.', emoji: '🚌' },
                   ],
                 },
                 {
-                  title: 'Vocabulary 2: Vacation Items',
+                  title: 'Vocabulary 2: 8 Essential Vacation Items (Trang 62–63)',
                   items: [
-                    { word: 'passport', pos: 'n', meaning: 'hộ chiếu', example: 'Don’t forget your passport at the airport.', emoji: '🛂' },
-                    { word: 'first aid kit', pos: 'n', meaning: 'hộp sơ cứu', example: 'Always pack a first aid kit for hiking.', emoji: '⛑️' },
-                    { word: 'sunglasses / sandals', pos: 'n (pl)', meaning: 'kính râm / dép xăng-đan', example: 'Bring sunglasses for the beach.', emoji: '🕶️' },
-                    { word: 'map / umbrella / tent', pos: 'n', meaning: 'bản đồ / ô dù / lều', example: 'We pitched a tent near the lake.', emoji: '⛺' },
+                    { word: 'passport / map / camera / sunglasses', pos: 'n', meaning: 'hộ chiếu / bản đồ / máy ảnh / kính râm', example: 'Don’t forget your passport at the airport.', emoji: '🛂' },
+                    { word: 'umbrella / tent / first aid kit / sandals', pos: 'n', meaning: 'ô (dù) / lều trại / hộp sơ cứu / dép quai hậu', example: 'Bring a first aid kit when camping.', emoji: '🩹' },
                   ],
                 },
               ],
               grammarSections: [
                 {
-                  title: '1. Past Simple of Be (was/were) & Can (could)',
-                  summary:
-                    'Quá khứ đơn diễn tả hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ (yesterday, last week/year, ... ago, in 2020).',
+                  title: '1. Past Simple: Was / Were & Could (Trang 56–57)',
+                  summary: 'Dùng "was" cho I/He/She/It và "were" cho You/We/They; "could" diễn tả khả năng trong quá khứ.',
                   table: {
-                    headers: ['Động từ', 'I / He / She / It', 'You / We / They'],
+                    headers: ['Chủ ngữ', 'Khẳng định (+)', 'Phủ định (-)', 'Nghi vấn (?)'],
                     rows: [
-                      ['Be (+)', 'was', 'were'],
-                      ['Be (-)', 'was not (wasn’t)', 'were not (weren’t)'],
-                      ['Can (+ / -)', 'could / couldn’t + V', 'could / couldn’t + V'],
+                      ['I / He / She / It', 'was', 'wasn’t', 'Was + S...?'],
+                      ['You / We / They', 'were', 'weren’t', 'Were + S...?'],
                     ],
                   },
                 },
                 {
-                  title: '2. Past Simple: Regular (-ed) & 20 Irregular Verbs (Giáo trình)',
-                  summary:
-                    'Động từ thường: khẳng định dùng V2/V-ed; phủ định dùng didn’t + V nguyên mẫu; nghi vấn dùng Did + S + V nguyên mẫu?',
+                  title: '2. Past Simple: Regular & Irregular Verbs (Trang 61–62)',
+                  summary: 'Bảng động từ bất quy tắc trọng tâm trong Unit 6 (đã chuẩn hóa chính tả break → broke).',
                   table: {
-                    headers: ['V1 (Nguyên mẫu)', 'V2 (Quá khứ)', 'V1 (Nguyên mẫu)', 'V2 (Quá khứ)'],
+                    headers: ['V1 → V2', 'V1 → V2', 'V1 → V2', 'V1 → V2'],
                     rows: [
-                      ['go / come', 'went / came', 'see / meet', 'saw / met'],
-                      ['have / do', 'had / did', 'buy / bring', 'bought / brought'],
-                      ['eat / drink', 'ate / drank', 'take / make', 'took / made'],
-                      ['get / give', 'got / gave', 'write / read', 'wrote / read (/red/)'],
-                      ['sleep / leave', 'slept / left', 'spend / lose', 'spent / lost'],
+                      ['break → broke', 'buy → bought', 'catch → caught', 'do → did'],
+                      ['grow → grew', 'hide → hid', 'keep → kept', 'know → knew'],
+                      ['make → made', 'pay → paid', 'read → read', 'say → said'],
+                      ['see → saw', 'sell → sold', 'send → sent', 'sleep → slept'],
+                      ['speak → spoke', 'spend → spent', 'tell → told', 'wear → wore'],
                     ],
                   },
-                  notes: [
-                    'Phát âm đuôi -ed: /ɪd/ sau t, d (wanted, needed); /t/ sau âm vô thanh p, k, f, s, sh, ch (watched, liked); /d/ sau các âm còn lại (played, stayed).',
-                  ],
                 },
               ],
+              listening: {
+                title: 'Listening: Describing Vacations (Trang 58)',
+                instruction: 'Nghe nhận xét về các kỳ nghỉ bằng tính từ mô tả (fantastic, terrible, disappointing, clean, awful, terrific).',
+                transcript: [
+                  'Speaker 1: Our beach holiday was fantastic! The hotel was clean and the weather was terrific.',
+                  'Speaker 2: Really? Mine was terrible. The flight was delayed and the food was awful.',
+                  'Speaker 3: My trip was quite short, only two days, and the museum was closed, so it was a bit disappointing.',
+                ],
+                exercises: [
+                  {
+                    title: 'Listening Match: How was the vacation?',
+                    items: [
+                      { prompt: 'How was Speaker 1’s hotel and weather?', options: ['Awful and short', 'Clean and terrific', 'Disappointing', 'Terrible'], answer: 1, explain: 'Speaker 1 nói: "The hotel was clean and the weather was terrific."' },
+                      { prompt: 'Why was Speaker 2’s trip terrible?', options: ['Lost passport', 'Flight delayed and awful food', 'Too short', 'Rainy'], answer: 1, explain: 'Chuyến bay bị trễ và đồ ăn tệ.' },
+                    ],
+                  },
+                ],
+              },
               reading: {
-                title: 'Reading: My First Trip to Hanoi',
+                title: 'Reading: My First Trip to Hanoi (Trang 60)',
                 paragraphs: [
-                  'Last summer, I went to Hanoi for the first time with my classmates. On the first day, we visited Hoan Kiem Lake and Tran Quoc Pagoda, and took lots of photos. The weather was sunny and warm.',
-                  'However, something funny happened at the hotel: my friend Nam and I mixed up our luggage because our suitcases looked almost identical! Luckily, we discovered it before going out for dinner and laughed a lot.',
+                  'Last summer, Nam took his first trip to Hanoi by plane. He booked a cheap flight and stayed at a small hotel in the city center. However, at the airport, his luggage was mixed up with a woman’s suitcase full of skirts and books!',
+                  'For the first two days, Nam had to wear his brother’s big clothes. Still, he had a great time visiting Hoan Kiem Lake and Tran Quoc Pagoda. Fortunately, the airline returned his bag on the last day of his trip.',
                 ],
                 questions: [
-                  {
-                    prompt: 'When did the writer go to Hanoi?',
-                    options: ['Last winter', 'Last summer', 'Two days ago', 'Next month'],
-                    answer: 1,
-                    explain: 'Câu đầu tiên: "Last summer, I went to Hanoi".',
-                  },
-                  {
-                    prompt: 'What problem did the writer and Nam have at the hotel?',
-                    options: [
-                      'They lost their passports.',
-                      'The hotel was closed.',
-                      'They mixed up their luggage.',
-                      'It rained all day.',
-                    ],
-                    answer: 2,
-                    explain: '"my friend Nam and I mixed up our luggage".',
-                  },
+                  { prompt: 'How did Nam travel to Hanoi?', options: ['By train', 'By bus', 'By plane', 'By motorbike'], answer: 2, explain: 'Đoạn 1: "took his first trip to Hanoi by plane".' },
+                  { prompt: 'What problem happened at the airport?', options: ['He lost his passport', 'His luggage was mixed up', 'He missed the flight', 'His hotel was closed'], answer: 1, explain: 'Hành lý của Nam bị nhầm với vali của một phụ nữ.' },
+                  { prompt: 'When did the airline return Nam’s bag?', options: ['On the first day', 'After two hours', 'On the last day', 'Never'], answer: 2, explain: 'Đoạn 2: "returned his bag on the last day of his trip".' },
                 ],
               },
               speakingAndWriting: {
-                speakingTitle: 'Speaking: Kể về kỳ nghỉ vừa qua',
+                speakingTitle: 'Speaking: Talking about a Past Trip',
                 phrases: [
-                  { en: 'Where did you go on your last vacation? — I went to Da Lat.', vi: 'Kỳ nghỉ vừa rồi bạn đi đâu? — Mình đi Đà Lạt.' },
-                  { en: 'How was the weather? — It was cool and pleasant.', vi: 'Thời tiết thế nào? — Mát mẻ và dễ chịu.' },
-                  { en: 'What did you do there? — We went sightseeing and ate local food.', vi: 'Bạn đã làm gì ở đó? — Bọn mình đi ngắm cảnh và ăn đặc sản.' },
+                  { en: 'Where did you go last summer? — I went to Hanoi.', vi: 'Mùa hè trước bạn đi đâu? — Tôi đã đi Hà Nội.' },
+                  { en: 'How was your trip? — It was fantastic!', vi: 'Chuyến đi thế nào? — Tuyệt vời lắm!' },
                 ],
-                writingPrompt: 'Viết 5 câu kể về chuyến đi gần nhất của bạn bằng thì Quá khứ đơn.',
+                writingPrompt: 'Viết 4–5 câu kể về chuyến du lịch gần nhất của bạn (đi đâu, bằng gì, làm gì, cảm nhận).',
                 sample:
-                  'Last year, I went to Nha Trang with my family by train. We stayed at a small hotel near the beach. Every morning, we swam in the sea and sunbathed. We also visited Vinpearl and ate fresh seafood. It was a wonderful trip!',
+                  'Last month, I went to Da Nang with my family by train. We stayed at a clean hotel near My Khe Beach. We swam in the sea, visited Ngu Hanh Son, and ate fresh seafood. It was a terrific vacation!',
               },
               drills: [
-                {
-                  prompt: 'We ___ to Ha Long Bay two years ago.',
-                  options: ['go', 'went', 'gone', 'going'],
-                  answer: 1,
-                  explain: '"two years ago" → Quá khứ đơn, V2 của go là went.',
-                },
-                {
-                  prompt: 'Where ___ you yesterday evening? I called you twice.',
-                  options: ['was', 'were', 'did', 'are'],
-                  answer: 1,
-                  explain: 'Chủ ngữ "you", không có động từ thường → dùng were.',
-                },
-                {
-                  prompt: 'She ___ her camera on the bus, so she couldn’t take any photos.',
-                  options: ['didn’t bring', 'didn’t brought', 'not brought', 'wasn’t bring'],
-                  answer: 0,
-                  explain: 'Phủ định Quá khứ đơn: didn’t + V nguyên mẫu (bring).',
-                },
+                { prompt: 'Where ___ you yesterday afternoon?', options: ['was', 'were', 'did', 'are'], answer: 1, explain: 'Chủ ngữ "you" ở Quá khứ đơn → were.' },
+                { prompt: 'She ___ a new camera before her vacation last week.', options: ['buy', 'buys', 'bought', 'buyed'], answer: 2, explain: 'Quá khứ bất quy tắc của buy là bought.' },
+                { prompt: 'We ___ go camping because it rained heavily.', options: ['didn’t', 'weren’t', 'wasn’t', 'don’t'], answer: 0, explain: 'Phủ định Quá khứ đơn với động từ thường "go" → didn’t.' },
+                { prompt: 'Which item helps you treat small cuts during a hike?', options: ['sunglasses', 'passport', 'first aid kit', 'tent'], answer: 2, explain: 'First aid kit = hộp sơ cứu.' },
+                { prompt: '___ you see Tran Quoc Pagoda in Hanoi?', options: ['Were', 'Did', 'Was', 'Do'], answer: 1, explain: 'Câu hỏi Quá khứ đơn với động từ thường "see" → Did.' },
               ],
             },
           },
         ],
       },
       {
-        id: 'eng-r56',
-        title: 'Review & Expansion: Units 5 & 6',
-        duration: '15 phút',
-        subtitle: 'Tổng ôn Present Continuous, Email gap-fills & Past Simple (Trang 65–71)',
+        id: 'eng-r3',
+        title: 'Review & Expansion: Units 5–6',
+        duration: '20 phút',
+        subtitle: 'Ôn tập Present Simple vs Continuous (Peter & Dan emails) & Past Simple (Trang 65–71)',
         blocks: [
           {
             type: 'english-review',
             data: {
-              title: 'Review & Expansion — Units 5 & 6',
+              title: 'Review & Expansion 5 & 6 (Drills A–N)',
               pages: 'Trang 65–71',
-              covers: 'Drills A–N: Present Continuous, Present Simple vs Continuous, Past Simple (regular/irregular) & sửa lỗi sai.',
+              covers: 'Hiện tại tiếp diễn, phân biệt Hiện tại đơn vs Tiếp diễn (email của Peter & Dan) và Quá khứ đơn.',
               drills: [
                 {
-                  section: 'Drills A–G: Present Simple vs Present Continuous',
-                  instruction: 'Chọn thì đúng cho ngữ cảnh email / hội thoại.',
+                  section: 'Part A–F: Present Continuous & Dan’s Email',
+                  instruction: 'Chọn thì Hiện tại đơn hoặc Hiện tại tiếp diễn phù hợp.',
                   items: [
-                    {
-                      prompt: 'Look! Nam ___ a traditional ao dai for the school festival.',
-                      options: ['wears', 'is wearing', 'wore', 'wear'],
-                      answer: 1,
-                      explain: 'Có "Look!" → hành động đang diễn ra → is wearing.',
-                    },
-                    {
-                      prompt: 'In Vietnam, people always ___ their houses before Tet.',
-                      options: ['clean', 'are cleaning', 'cleaned', 'cleans'],
-                      answer: 0,
-                      explain: 'Phong tục lặp lại + "always" → Hiện tại đơn (clean).',
-                    },
+                    { prompt: 'Order: reading / now / a book / is / she', options: ['She is reading a book now.', 'She reading is a book now.', 'Is she reading a book now.', 'Now reading she is a book.'], answer: 0, explain: 'S + is + V-ing + O + now.' },
+                    { prompt: 'Hi Susan, I ___ (write) this email from a café in London right now.', options: ['write', 'am writing', 'wrote', 'writes'], answer: 1, explain: 'Hành động đang viết ngay lúc này ("right now") → am writing.' },
+                    { prompt: 'I usually ___ (drink) tea, but today I ___ (have) coffee.', options: ['drink / am having', 'am drinking / have', 'drinks / have', 'drank / had'], answer: 0, explain: 'Thói quen (usually) → drink; hôm nay khác thường (today) → am having.' },
                   ],
                 },
                 {
-                  section: 'Drills H–N: Past Simple & Error Correction',
-                  instruction: 'Tìm đáp án đúng cho câu Quá khứ đơn.',
+                  section: 'Part G–N: Past Simple',
+                  instruction: 'Chia động từ ở thì Quá khứ đơn.',
                   items: [
-                    {
-                      prompt: 'Did you ___ your passport before leaving the hotel?',
-                      options: ['checked', 'checking', 'check', 'checks'],
-                      answer: 2,
-                      explain: 'Sau trợ động từ "Did" luôn dùng động từ nguyên mẫu (check).',
-                    },
-                    {
-                      prompt: 'Tìm phần SAI trong câu: "Yesterday, I (A) go to the beach and (B) swam with (C) my friends (D) all afternoon."',
-                      options: ['(A) go → went', '(B) swam → swim', '(C) my → mine', '(D) all → every'],
-                      answer: 0,
-                      explain: 'Có "Yesterday" nên (A) go phải chia quá khứ thành went.',
-                    },
+                    { prompt: 'They ___ (spend) five days in Hue last summer.', options: ['spended', 'spend', 'spent', 'spending'], answer: 2, explain: 'V2 của spend là spent.' },
+                    { prompt: 'What time ___ the train ___ yesterday?', options: ['did / arrive', 'did / arrived', 'was / arrive', 'were / arrived'], answer: 0, explain: 'Did + S + V nguyên mẫu.' },
+                    { prompt: 'He ___ (wear) a warm scarf because it ___ (be) very cold.', options: ['weared / was', 'wore / was', 'wore / were', 'worn / was'], answer: 1, explain: 'wear → wore; it → was.' },
                   ],
                 },
               ],
@@ -1041,28 +881,6 @@ export const englishModules1to3: Chapter[] = [
         ],
       },
     ],
-    quiz: [
-      {
-        id: 'q-eng-m3-1',
-        question: 'Listen! Someone ___ at the door.',
-        options: ['knocks', 'is knocking', 'knocked', 'knock'],
-        correctIndex: 1,
-        explanation: 'Dấu hiệu "Listen!" → Hiện tại tiếp diễn (is knocking).',
-      },
-      {
-        id: 'q-eng-m3-2',
-        question: 'My family ___ a great time in Da Nang last month.',
-        options: ['have', 'has', 'had', 'having'],
-        correctIndex: 2,
-        explanation: '"last month" → Quá khứ đơn, V2 của have là had.',
-      },
-      {
-        id: 'q-eng-m3-3',
-        question: 'Từ nào có đuôi "-ed" phát âm là /ɪd/?',
-        options: ['watched', 'played', 'visited', 'cooked'],
-        correctIndex: 2,
-        explanation: 'visit kết thúc bằng /t/ nên visited đọc là /ˈvɪzɪtɪd/.',
-      },
-    ],
+    quiz: [],
   },
 ]

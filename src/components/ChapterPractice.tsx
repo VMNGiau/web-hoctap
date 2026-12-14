@@ -21,7 +21,7 @@ export function ChapterPractice({
   const badgeCls = {
     'prob-stats': 'bg-indigo-100 text-indigo-800',
     law: 'bg-teal-100 text-teal-800',
-    english: 'bg-violet-100 text-violet-800',
+    english: 'bg-blue-100 text-blue-800',
   }[subjectId]
 
   const correctCount = quiz.reduce(

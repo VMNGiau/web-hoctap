@@ -5,6 +5,14 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
+:root {
+  --m-in: 150ms;
+  --m-out: 120ms;
+  --m-press: 90ms;
+  --m-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --m-ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -25,6 +33,95 @@
   }
   ::-webkit-scrollbar-thumb:hover {
     background: #9ca3af;
+  }
+}
+
+/* HyperFrames-inspired entrance & ambient stage */
+@keyframes hf-enter-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hf-aurora-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -10px, 0) scale(1.06);
+  }
+}
+
+@keyframes hf-wave-bar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+[data-enter] {
+  animation: hf-enter-up 460ms var(--m-ease-enter) both;
+}
+
+.hf-aurora-stage {
+  position: relative;
+  overflow: hidden;
+}
+
+.hf-aurora-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(42px);
+  opacity: 0.42;
+  pointer-events: none;
+  animation: hf-aurora-drift 9s ease-in-out infinite;
+}
+
+.hf-card-lift {
+  transition:
+    transform var(--m-in) var(--m-ease),
+    box-shadow var(--m-in) var(--m-ease),
+    border-color var(--m-in) var(--m-ease);
+}
+
+.hf-card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -12px rgba(15, 23, 42, 0.14);
+}
+
+.hf-btn {
+  transition:
+    transform var(--m-press) var(--m-ease),
+    background-color var(--m-in) var(--m-ease),
+    border-color var(--m-in) var(--m-ease),
+    color var(--m-in) var(--m-ease);
+}
+
+.hf-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.hf-wave-bar {
+  transform-origin: bottom;
+  animation: hf-wave-bar 0.85s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-enter],
+  .hf-aurora-blob,
+  .hf-wave-bar {
+    animation: none !important;
+  }
+  .hf-card-lift,
+  .hf-btn {
+    transition: none !important;
   }
 }
 

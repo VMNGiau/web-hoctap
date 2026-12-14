@@ -41,7 +41,7 @@ function ExampleCard({
   const accentBtn = {
     'prob-stats': 'text-indigo-700 hover:bg-indigo-50',
     law: 'text-teal-700 hover:bg-teal-50',
-    english: 'text-violet-700 hover:bg-violet-50',
+    english: 'text-blue-700 hover:bg-blue-50',
   }[subjectId]
 
   return (
@@ -112,10 +112,10 @@ export function LessonRenderer({
       widgetIcon: 'bg-teal-100 text-teal-700',
     },
     english: {
-      lead: 'bg-violet-50/50 border-violet-200/80',
-      check: 'text-violet-600',
+      lead: 'bg-blue-50/50 border-blue-200/80',
+      check: 'text-blue-600',
       defaultAccent: 'indigo' as const,
-      widgetIcon: 'bg-violet-100 text-violet-700',
+      widgetIcon: 'bg-blue-100 text-blue-700',
     },
   }[subjectId]
 

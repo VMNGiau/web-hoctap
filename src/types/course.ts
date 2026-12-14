@@ -139,6 +139,22 @@ export interface EnglishDrillItem {
   explain: string
 }
 
+export interface EnglishListeningSection {
+  title: string
+  instruction: string
+  transcript: string[]
+  exercises: {
+    title: string
+    items: EnglishDrillItem[]
+  }[]
+}
+
+export interface EnglishReadingPassage {
+  title: string
+  paragraphs: string[]
+  questions: EnglishDrillItem[]
+}
+
 export interface EnglishUnitData {
   unitNumber: number
   title: string
@@ -149,11 +165,9 @@ export interface EnglishUnitData {
     items: EnglishVocabItem[]
   }[]
   grammarSections: EnglishGrammarSection[]
-  reading: {
-    title: string
-    paragraphs: string[]
-    questions: EnglishDrillItem[]
-  }
+  listening?: EnglishListeningSection
+  reading: EnglishReadingPassage
+  secondReading?: EnglishReadingPassage
   speakingAndWriting: {
     speakingTitle: string
     phrases: { en: string; vi: string }[]
